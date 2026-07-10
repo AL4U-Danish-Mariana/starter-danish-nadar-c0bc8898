@@ -1,0 +1,2515 @@
+{
+  "site_name": "Danish Nadar",
+  "site_type": "personal portfolio",
+  "background_style": "gradient",
+  "brand_name_color": "#d01616",
+  "primary_audience": "recruiters, employers, collaborators, and professional contacts",
+  "primary_conversion_goal": "view projects and make contact",
+  "audience": "",
+  "business_goal": "AI Engineer and Full-Stack Developer focused on designing, developing, and maintaining scalable web applications, backend services, and AI-powered software solutions.",
+  "brand_voice": "",
+  "semantic_profile": {
+    "identity": "AI Engineer and Full-Stack Developer focused on designing, developing, and maintaining scalable web applications, backend services, and AI-powered software solutions.",
+    "profession": "",
+    "story": "AI Engineer and Full-Stack Developer focused on designing, developing, and maintaining scalable web applications, backend services, and AI-powered software solutions.",
+    "differentiator": "Built and deployed a full-stack AI web application MVP in one week through rapid prototyping, agile iteration, and feedback-driven development.",
+    "about_copy": ""
+  },
+  "hero_strategy": {
+    "title": "Danish Nadar",
+    "role": "",
+    "identity_tag": "Programming Portfolio",
+    "headline": "AI Engineer and Full-Stack Developer focused on designing, developing",
+    "subtitle": "AI Engineer and Full-Stack Developer focused on designing, developing, and maintaining scalable web applications, backend services, and AI-powered software solutions.",
+    "value_proposition": "Built and deployed a full-stack AI web application MVP in one week through rapid prototyping, agile iteration, and feedback-driven development.",
+    "primary_cta": "View Projects",
+    "secondary_cta": "Connect on LinkedIn",
+    "hero_image_choice": "Use the supplied professional portrait in the hero; otherwise use the highest-priority brand image."
+  },
+  "design_direction": {
+    "color_palette": {
+      "color1": "#C91313",
+      "color2": "#3477FE"
+    },
+    "typography": "Modern, readable, polished sans-serif typography with strong hierarchy.",
+    "layout_style": "portfolio hero, bento about, featured projects, timeline, skills, credentials, gallery, contact panel",
+    "button_style": "premium pill/card CTAs with icons, hover states, active states, and visible focus states",
+    "card_style": "polished cards with meaningful content roles, not raw extracted fact cards",
+    "section_rhythm": "hero, narrative, work/services, proof/credentials, visual story, contact"
+  },
+  "narrative_strategy": {
+    "core_story": "AI Engineer and Full-Stack Developer focused on designing, developing, and maintaining scalable web applications, backend services, and AI-powered software solutions.",
+    "credibility_path": "Use the strongest source-grounded evidence before the contact invitation.",
+    "visitor_takeaway": "AI Engineer and Full-Stack Developer focused on designing, developing, and maintaining scalable web applications, backend services, and AI-powered software solutions."
+  },
+  "content_map": {
+    "hero": [
+      "AI Engineer and Full-Stack Developer focused on designing, developing, and maintaining scalable web applications, backend services, and AI-powered software solutions.",
+      "Hands-on experience with React, JavaScript/TypeScript, Python, REST APIs, databases, cloud deployment, testing, debugging, and rapid product development across startup, education, robotics, and security environments."
+    ],
+    "about": [
+      "AI Engineer and Full-Stack Developer focused on designing, developing, and maintaining scalable web applications, backend services, and AI-powered software solutions.",
+      "Hands-on experience with React, JavaScript/TypeScript, Python, REST APIs, databases, cloud deployment, testing, debugging, and rapid product development across startup, education, robotics, and security environments.",
+      "Programming & Web: Python, JavaScript, TypeScript, React.js, HTML, CSS, Node.js, Java, SQL, REST APIs, JSON, Full-Stack Dev.",
+      "Databases & Cloud: PostgreSQL, MySQL, MongoDB, Supabase, Vercel, AWS Services, Azure AI Foundry, Docker, Database Design AI/ML: LLMs, prompt/context engineering, Groq, Ollama, Hugging Face, PyTorch, TensorFlow, Scikit-Learn, NLP, computer vision LLM & Development Tools: ChatGPT, Claude, GitHub Copilot, Cursor,…",
+      "Product & Collaboration: Cross-functional collaboration, technical communication, ambiguity and stakeholder management."
+    ],
+    "projects": [
+      "Built and deployed a full",
+      "Scaled repetitive DNS security reviews into a data",
+      "Built a Python pipeline to automate SPF, DKIM, and DMARC validation across DNS records…"
+    ],
+    "experience": [
+      "AI Engineer and Full-Stack Developer focused on designing, developing, and maintaining scalable web applications, backend services, and AI-powered software solutions.",
+      "Hands-on experience with React, JavaScript/TypeScript, Python, REST APIs, databases, cloud deployment, testing, debugging, and rapid product development across startup, education, robotics, and security environments.",
+      "Machine Learning Engineer – Grupo Eloria",
+      "Worked with the CTO to evaluate scalable AI architecture, AWS infrastructure, backend services, and data-flow feasibility.",
+      "Software Automation Engineer (Contractor Position) – Technology Transition Paradigm (TTP)",
+      "AI Software Development Intern – OfficePro, Inc."
+    ],
+    "education": [],
+    "skills": [
+      "AI Engineer and Full-Stack Developer focused on designing, developing, and maintaining scalable web applications, backend services, and AI-powered software solutions.",
+      "Hands-on experience with React, JavaScript/TypeScript, Python, REST APIs, databases, cloud deployment, testing, debugging, and rapid product development across startup, education, robotics, and security environments.",
+      "Programming & Web: Python, JavaScript, TypeScript, React.js, HTML, CSS, Node.js, Java, SQL, REST APIs, JSON, Full-Stack Dev.",
+      "Databases & Cloud: PostgreSQL, MySQL, MongoDB, Supabase, Vercel, AWS Services, Azure AI Foundry, Docker, Database Design AI/ML: LLMs, prompt/context engineering, Groq, Ollama, Hugging Face, PyTorch, TensorFlow, Scikit-Learn, NLP, computer vision LLM & Development Tools: ChatGPT, Claude, GitHub Copilot, Cursor,…",
+      "Machine Learning Engineer – Grupo Eloria",
+      "Built and deployed a full-stack AI web application MVP in one week through rapid prototyping, agile iteration, and feedback-driven development.",
+      "Worked with the CTO to evaluate scalable AI architecture, AWS infrastructure, backend services, and data-flow feasibility.",
+      "Contributed to technical planning across AI features, cloud infrastructure, architecture, and deployment constraints.",
+      "Used LLM tools and AI-assisted workflows to accelerate experimentation, debugging, and prototype development.",
+      "Software Automation Engineer (Contractor Position) – Technology Transition Paradigm (TTP)"
+    ],
+    "leadership": [],
+    "achievements": [],
+    "contact": [
+      "danish.t.nadar@gmail.com"
+    ]
+  },
+  "image_strategy": {
+    "uploaded_asset_count": 7,
+    "minimum_asset_usage_ratio": 0.8,
+    "assets": [
+      {
+        "field": "gallery",
+        "src": "assets/gallery-3.jpg",
+        "originalName": "itr-leadership.jpg",
+        "mimetype": "image/jpeg",
+        "vision_analyzed": true,
+        "importance_score": 93,
+        "visual_quality": {
+          "width": 960,
+          "height": 960,
+          "megapixels": 0.92,
+          "resolution_score": 54,
+          "sharpness_score": 100,
+          "exposure_score": 77,
+          "overall_score": 75
+        },
+        "subject": "The image is an infographic titled \"Treasurer Danish Nadar - Artificial Intelligence\". It features a photo of a young man",
+        "scene": "The image is an infographic titled \"Treasurer Danish Nadar - Artificial Intelligence\". It features a photo of a young man in a suit and tie, with a smile on his face. He is standing in front of a computer screen with a red and black logo…",
+        "relationship_to_text": "MAIN SOURCE: Danish-Nadar_AI-Engineer-Resume_06-09-26 (1).pdf",
+        "recommended_placement": "hero",
+        "recommended_crop": "portrait crop; preserve the full face, shoulders, and natural headroom",
+        "caption": "The image is an infographic titled \"Treasurer Danish Nadar - Artificial Intelligence\". It features a photo of a young man in a suit and tie, with a smile on his face. He is standing in front of a computer screen with a…",
+        "subtitle": "MAIN SOURCE: Danish-Nadar_AI-Engineer-Resume_06-09-26 (1).pdf",
+        "priority": 93,
+        "semantic_type": "supporting_gallery_image"
+      },
+      {
+        "field": "headshot",
+        "src": "assets/headshot.png",
+        "originalName": "DN-Professional-Photo-Icon.png",
+        "mimetype": "image/png",
+        "vision_analyzed": true,
+        "importance_score": 85,
+        "visual_quality": {
+          "width": 500,
+          "height": 500,
+          "megapixels": 0.25,
+          "resolution_score": 38,
+          "sharpness_score": 49,
+          "exposure_score": 77,
+          "overall_score": 50
+        },
+        "subject": "The image is a portrait of a young man",
+        "scene": "The image is a portrait of a young man in a formal attire. He is wearing a black blazer, a maroon shirt, and a red and white checkered tie. He has dark hair and is wearing glasses. The man is smiling and looking directly at the camera. The…",
+        "relationship_to_text": "Designed, researched, and deployed an AI-powered “Leadership Avatar” platform, enabling scholars and participants to strengthen leadership and interpersonal skills through simulated, interactive role-play experiences.",
+        "recommended_placement": "hero",
+        "recommended_crop": "portrait crop; preserve the full face, shoulders, and natural headroom",
+        "caption": "The image is a portrait of a young man in a formal attire. He is wearing a black blazer, a maroon shirt, and a red and white checkered tie. He has dark hair and is wearing glasses. The man is smiling and looking…",
+        "subtitle": "Designed, researched, and deployed an AI-powered “Leadership Avatar” platform, enabling scholars and participants to strengthen leadership and interpersonal skills through simulated, interactive role-play experiences.",
+        "priority": 85,
+        "semantic_type": "professional_portrait"
+      },
+      {
+        "field": "gallery",
+        "src": "assets/gallery-5.jpg",
+        "originalName": "starkhacks-observ-e-win.jpg",
+        "mimetype": "image/jpeg",
+        "vision_analyzed": true,
+        "importance_score": 82,
+        "visual_quality": {
+          "width": 1920,
+          "height": 1273,
+          "megapixels": 2.44,
+          "resolution_score": 91,
+          "sharpness_score": 47,
+          "exposure_score": 68,
+          "overall_score": 71
+        },
+        "subject": "The image is a certificate of participation issued by the Humanoid Robot Club. The certificate is rectangular",
+        "scene": "The image is a certificate of participation issued by the Humanoid Robot Club. The certificate is rectangular in shape with a black border and a white background. On the left side of the certificate, there is a logo of the company \"Stark…",
+        "relationship_to_text": "MAIN SOURCE: Danish-Nadar_AI-Engineer-Resume_06-09-26 (1).pdf",
+        "recommended_placement": "navigation or hero brand anchor",
+        "recommended_crop": "contain the full mark without clipping",
+        "caption": "The image is a certificate of participation issued by the Humanoid Robot Club. The certificate is rectangular in shape with a black border and a white background. On the left side of the certificate, there is a logo of…",
+        "subtitle": "MAIN SOURCE: Danish-Nadar_AI-Engineer-Resume_06-09-26 (1).pdf",
+        "priority": 82,
+        "semantic_type": "supporting_gallery_image"
+      },
+      {
+        "field": "gallery",
+        "src": "assets/gallery-4.jpg",
+        "originalName": "officepro-internship.jpg",
+        "mimetype": "image/jpeg",
+        "vision_analyzed": true,
+        "importance_score": 80,
+        "visual_quality": {
+          "width": 1200,
+          "height": 1200,
+          "megapixels": 1.44,
+          "resolution_score": 67,
+          "sharpness_score": 32,
+          "exposure_score": 86,
+          "overall_score": 59
+        },
+        "subject": "The image is a promotional graphic for Danish Nadar, an AI Software Development Intern at OfficePro. The background of the image is blue with a photo of Nadar",
+        "scene": "The image is a promotional graphic for Danish Nadar, an AI Software Development Intern at OfficePro. The background of the image is blue with a photo of Nadar in the center. He is wearing a black suit and glasses and is smiling at the…",
+        "relationship_to_text": "MAIN SOURCE: Danish-Nadar_AI-Engineer-Resume_06-09-26 (1).pdf",
+        "recommended_placement": "navigation or hero brand anchor",
+        "recommended_crop": "contain the full mark without clipping",
+        "caption": "The image is a promotional graphic for Danish Nadar, an AI Software Development Intern at OfficePro. The background of the image is blue with a photo of Nadar in the center. He is wearing a black suit and glasses and is…",
+        "subtitle": "MAIN SOURCE: Danish-Nadar_AI-Engineer-Resume_06-09-26 (1).pdf",
+        "priority": 80,
+        "semantic_type": "supporting_gallery_image"
+      },
+      {
+        "field": "logo",
+        "src": "assets/logo.png",
+        "originalName": "dn-logo.png",
+        "mimetype": "image/png",
+        "vision_analyzed": true,
+        "importance_score": 76,
+        "visual_quality": {
+          "width": 1024,
+          "height": 1024,
+          "megapixels": 1.05,
+          "resolution_score": 57,
+          "sharpness_score": 73,
+          "exposure_score": 22,
+          "overall_score": 56
+        },
+        "subject": "The image is a logo or emblem with a dark background. It consists of three overlapping triangles, each with a different color - red, blue, and white. The red triangle is on the…",
+        "scene": "The image is a logo or emblem with a dark background. It consists of three overlapping triangles, each with a different color - red, blue, and white. The red triangle is on the left side, the blue triangle is in the middle, and the white…",
+        "relationship_to_text": "Designed, researched, and deployed an AI-powered “Leadership Avatar” platform, enabling scholars and participants to strengthen leadership and interpersonal skills through simulated, interactive role-play experiences.",
+        "recommended_placement": "navigation or hero brand anchor",
+        "recommended_crop": "contain the full mark without clipping",
+        "caption": "The image is a logo or emblem with a dark background. It consists of three overlapping triangles, each with a different color - red, blue, and white. The red triangle is on the left side, the blue triangle is in the…",
+        "subtitle": "Designed, researched, and deployed an AI-powered “Leadership Avatar” platform, enabling scholars and participants to strengthen leadership and interpersonal skills through simulated, interactive role-play experiences.",
+        "priority": 76,
+        "semantic_type": "logo_or_brand_asset"
+      },
+      {
+        "field": "gallery",
+        "src": "assets/gallery-2.jpg",
+        "originalName": "intelligent-systems-safer-roads.jpg",
+        "mimetype": "image/jpeg",
+        "vision_analyzed": true,
+        "importance_score": 73,
+        "visual_quality": {
+          "width": 1672,
+          "height": 941,
+          "megapixels": 1.57,
+          "resolution_score": 70,
+          "sharpness_score": 74,
+          "exposure_score": 21,
+          "overall_score": 62
+        },
+        "subject": "The image shows a young man",
+        "scene": "The image shows a young man in a suit and glasses standing in front of a futuristic cityscape at night. He is smiling and has his arms crossed. The man is wearing a red tie and a black suit jacket. The cityscape behind him is filled with…",
+        "relationship_to_text": "Working with CAN-based vehicle signals to understand how perception and vehicle-state data interact",
+        "recommended_placement": "matching project case study",
+        "recommended_crop": "landscape crop centered on the primary interface",
+        "caption": "The image shows a young man in a suit and glasses standing in front of a futuristic cityscape at night. He is smiling and has his arms crossed. The man is wearing a red tie and a black suit jacket. The cityscape behind…",
+        "subtitle": "Working with CAN-based vehicle signals to understand how perception and vehicle-state data interact",
+        "priority": 73,
+        "semantic_type": "supporting_gallery_image"
+      },
+      {
+        "field": "gallery",
+        "src": "assets/gallery-1.jpg",
+        "originalName": "ecocar-autonomy.jpg",
+        "mimetype": "image/jpeg",
+        "vision_analyzed": true,
+        "importance_score": 70,
+        "visual_quality": {
+          "width": 1080,
+          "height": 1080,
+          "megapixels": 1.17,
+          "resolution_score": 60,
+          "sharpness_score": 51,
+          "exposure_score": 64,
+          "overall_score": 58
+        },
+        "subject": "The image is a promotional poster for a team member named Danish Nadar, an artificial intelligence 2nd year undergraduate student at the University of Illinois Tech Ecocar. The…",
+        "scene": "The image is a promotional poster for a team member named Danish Nadar, an artificial intelligence 2nd year undergraduate student at the University of Illinois Tech Ecocar. The poster has a black background with a photo of Nadar in the…",
+        "relationship_to_text": "MAIN SOURCE: Danish-Nadar_AI-Engineer-Resume_06-09-26 (1).pdf",
+        "recommended_placement": "leadership, speaking, or experience story",
+        "recommended_crop": "preserve the subject and environmental context",
+        "caption": "The image is a promotional poster for a team member named Danish Nadar, an artificial intelligence 2nd year undergraduate student at the University of Illinois Tech Ecocar. The poster has a black background with a photo…",
+        "subtitle": "MAIN SOURCE: Danish-Nadar_AI-Engineer-Resume_06-09-26 (1).pdf",
+        "priority": 70,
+        "semantic_type": "supporting_gallery_image"
+      }
+    ],
+    "placement_rules": [
+      "Use professional portraits in the hero/about area when available.",
+      "A supplied professional portrait is mandatory in the hero and must never be demoted to a gallery-only image.",
+      "Use logos and brand marks as brand anchors, never as blurry generic placeholders.",
+      "Use certificates in an achievements/gallery context, not as generic marketing cards.",
+      "Use project, robotics, conference, screenshot, and media assets near the matching story section.",
+      "If an image is privacy-sensitive or irrelevant, omit it only when the quality validator can explain why."
+    ],
+    "customer_visual_direction": ""
+  },
+  "site_archetype": {
+    "id": "image_led_portfolio",
+    "directive": "Image-led creative/media portfolio: image-forward hero, gallery-led layout, visual project cards with minimal copy, and restrained typography that lets uploaded media lead.",
+    "skin": {
+      "base": "editorial-light",
+      "heroStyle": "media-fullbleed",
+      "cardStyle": "bento",
+      "accentTreatment": "flat"
+    }
+  },
+  "design_seed": "3d5e06e2fdd2c2e9",
+  "theme_system": {
+    "primary_palette": {
+      "100": "color-mix(in srgb,#C91313 12%,#fff)",
+      "500": "#C91313",
+      "700": "#C91313"
+    },
+    "accent_palette": {
+      "100": "color-mix(in srgb,#3477FE 12%,#fff)",
+      "400": "#3477FE",
+      "600": "#3477FE"
+    },
+    "neutral_palette": {
+      "ink": "#111827",
+      "muted": "#5b6475",
+      "paper": "#fbfdff",
+      "soft": "#f0f4f8",
+      "line": "#dce4ee"
+    },
+    "card_radius": "20px",
+    "card_depth": "glass",
+    "shadow_style": "0 22px 64px rgba(15,23,42,.13)",
+    "animation_density": "cinematic",
+    "typography_personality": {
+      "name": "quiet architectural",
+      "display": "Avenir Next, Century Gothic, Segoe UI, sans-serif",
+      "body": "Inter, Segoe UI, Arial, sans-serif"
+    },
+    "spacing_scale": {
+      "section": "clamp(52px,7vw,88px)",
+      "gap": "14px"
+    },
+    "background_system": "layered-frost",
+    "nav_style": "floating",
+    "texture": "grain",
+    "image_treatment": "angled",
+    "interaction_intensity": "rich",
+    "motion_personality": "creative",
+    "accent_style": "vibrant",
+    "card_style": "glass",
+    "section_separator": "floating-orbit",
+    "visual_language": "Contemporary magazine profile",
+    "preferences": {
+      "interaction_style": "rich",
+      "mouse_effects": "light",
+      "scroll_animations": "cinematic",
+      "card_style": "glass",
+      "section_density": "compact",
+      "animation_style": "creative",
+      "accent_style": "vibrant"
+    }
+  },
+  "narrative_graph": {
+    "core_identity": {
+      "name": "Danish Nadar",
+      "profession": "",
+      "identity": "AI Engineer and Full-Stack Developer focused on designing, developing, and maintaining scalable web applications, backend services, and AI-powered software solutions."
+    },
+    "supporting_identities": [
+      "Programming",
+      "Leadership",
+      "Full-Stack Development"
+    ],
+    "major_themes": [
+      "Impact",
+      "Programming",
+      "Leadership",
+      "Full-Stack Development"
+    ],
+    "evidence": {
+      "projects": [
+        {
+          "title": "Built and deployed a full",
+          "score": 9
+        },
+        {
+          "title": "Scaled repetitive DNS security reviews into a data",
+          "score": 8
+        },
+        {
+          "title": "Built a Python pipeline to automate SPF, DKIM, and DMARC validation across DNS records…",
+          "score": 3
+        }
+      ],
+      "experience": [
+        {
+          "organization": "Grupo Eloria",
+          "roles": [
+            "Machine Learning Engineer"
+          ]
+        },
+        {
+          "organization": "Technology Transition Paradigm (TTP)",
+          "roles": [
+            "Software Automation Engineer (Contractor Position)"
+          ]
+        },
+        {
+          "organization": "AI Leadership Studio",
+          "roles": [
+            "AILA"
+          ]
+        },
+        {
+          "organization": "Scam Training Simulator",
+          "roles": [
+            "Scammantha"
+          ]
+        },
+        {
+          "organization": "danish-portfolio-orpin-nine.vercel.app",
+          "roles": [
+            "Personal Portfolio"
+          ]
+        }
+      ],
+      "achievements": [],
+      "differentiators": [
+        "Built and deployed a full",
+        "Built a Python pipeline to automate SPF, DKIM, and DMARC validation across DNS records…",
+        "Automated deployment and maintenance workflows with Python and PowerShell to support a…"
+      ]
+    },
+    "visual_assets": [
+      {
+        "src": "assets/gallery-3.jpg",
+        "subject": "The image is an infographic titled \"Treasurer Danish Nadar - Artificial Intelligence\". It features a photo of a young man",
+        "priority": 93,
+        "placement": "hero"
+      },
+      {
+        "src": "assets/headshot.png",
+        "subject": "The image is a portrait of a young man",
+        "priority": 85,
+        "placement": "hero"
+      },
+      {
+        "src": "assets/gallery-5.jpg",
+        "subject": "The image is a certificate of participation issued by the Humanoid Robot Club. The certificate is rectangular",
+        "priority": 82,
+        "placement": "navigation or hero brand anchor"
+      },
+      {
+        "src": "assets/gallery-4.jpg",
+        "subject": "The image is a promotional graphic for Danish Nadar, an AI Software Development Intern at OfficePro. The background of the image is blue with a photo of Nadar",
+        "priority": 80,
+        "placement": "navigation or hero brand anchor"
+      },
+      {
+        "src": "assets/logo.png",
+        "subject": "The image is a logo or emblem with a dark background. It consists of three overlapping triangles, each with a different color - red, blue, and white. The red triangle is on the…",
+        "priority": 76,
+        "placement": "navigation or hero brand anchor"
+      },
+      {
+        "src": "assets/gallery-2.jpg",
+        "subject": "The image shows a young man",
+        "priority": 73,
+        "placement": "matching project case study"
+      },
+      {
+        "src": "assets/gallery-1.jpg",
+        "subject": "The image is a promotional poster for a team member named Danish Nadar, an artificial intelligence 2nd year undergraduate student at the University of Illinois Tech Ecocar. The…",
+        "priority": 70,
+        "placement": "leadership, speaking, or experience story"
+      }
+    ],
+    "calls_to_action": [
+      "email",
+      "linkedin"
+    ],
+    "highlight_story": {
+      "category": "Impact",
+      "confidence": 0.92,
+      "items": [
+        {
+          "value": "50+",
+          "label": "Automated deployment and maintenance workflows with Python and PowerShell to.",
+          "description": "Automated deployment and maintenance workflows with Python and PowerShell to support a computer training fleet.",
+          "source": "Automated deployment and maintenance workflows with Python and PowerShell to support a 50+ computer training fleet.",
+          "score": 10
+        },
+        {
+          "value": "40x",
+          "label": "Scaled repetitive DNS security reviews into a data-processing/reporting workflow, accelerating.",
+          "description": "Scaled repetitive DNS security reviews into a data-processing/reporting workflow, accelerating analysis by roughly .",
+          "source": "Scaled repetitive DNS security reviews into a data-processing/reporting workflow, accelerating analysis by roughly 40x.",
+          "score": 6
+        },
+        {
+          "value": "5",
+          "label": "grounded professional and leadership roles",
+          "source": "derived from grounded experience entries",
+          "score": 6
+        },
+        {
+          "value": "5",
+          "label": "organizations represented across the experience story",
+          "source": "derived from grounded experience entries",
+          "score": 5
+        }
+      ],
+      "numeric": true
+    },
+    "about_copy": "AI Engineer and Full-Stack Developer focused on designing, developing, and maintaining scalable web applications, backend services, and AI-powered software solutions.",
+    "emphasis_terms": [
+      "Programming",
+      "Python",
+      "JavaScript",
+      "TypeScript",
+      "React.js",
+      "HTML",
+      "CSS",
+      "Node.js",
+      "Java",
+      "SQL",
+      "REST APIs",
+      "JSON",
+      "Full-Stack Dev",
+      "Leadership",
+      "Cross-functional collaboration",
+      "technical communication",
+      "ambiguity and stakeholder management",
+      "financial processes"
+    ],
+    "section_confidence": {
+      "about": 0.98,
+      "projects": 0.82,
+      "services": 0,
+      "audience": 0,
+      "experience": 0.98,
+      "skills": 0.77,
+      "highlights": 0.92,
+      "achievements": 0,
+      "gallery": 0.99,
+      "faq": 0.905,
+      "contact": 0.98
+    },
+    "section_sequence": [
+      "hero",
+      "about",
+      "highlights",
+      "projects",
+      "experience",
+      "skills",
+      "gallery",
+      "faq",
+      "contact"
+    ],
+    "section_labels": {
+      "about": "About Danish",
+      "projects": "Work with Consequence",
+      "services": "How We Help",
+      "audience": "Where This Helps",
+      "experience": "Roles & Outcomes",
+      "skills": "Capability Map",
+      "highlights": "Impact",
+      "achievements": "Credentials & Recognition",
+      "gallery": "Scenes from the Work",
+      "faq": "A Few Useful Answers",
+      "contact": "Let’s Connect"
+    },
+    "section_variants": {
+      "about": "bento",
+      "highlights": "split",
+      "projects": "rail",
+      "experience": "mosaic",
+      "skills": "mosaic",
+      "gallery": "mosaic",
+      "faq": "rail"
+    },
+    "section_separators": {
+      "about": "angled-plane",
+      "highlights": "none",
+      "projects": "none",
+      "experience": "fine-rule",
+      "skills": "angled-plane",
+      "gallery": "none",
+      "faq": "gradient-haze"
+    },
+    "five_second_story": "AI Engineer and Full-Stack Developer focused on designing, developing"
+  },
+  "input_intelligence": {
+    "available": true,
+    "semantic_clusters": [
+      {
+        "id": "theme-2",
+        "label": "Artificial Intelligence",
+        "importance_score": 100,
+        "sentences": [
+          "AI Engineer and Full-Stack Developer focused on designing, developing, and maintaining scalable web applications, backend services, and AI-powered software solutions.",
+          "Built and deployed a full-stack AI web application MVP in one week through rapid prototyping, agile iteration, and feedback-driven development.",
+          "Worked with the CTO to evaluate scalable AI architecture, AWS infrastructure, backend services, and data-flow feasibility.",
+          "Contributed to technical planning across AI features, cloud infrastructure, architecture, and deployment constraints.",
+          "Used LLM tools and AI-assisted workflows to accelerate experimentation, debugging, and prototype development.",
+          "AI Software Development Intern – OfficePro, Inc.",
+          "Prototyped AI-powered instructional software using Azure AI Foundry, Python, and cloud-based AI services.",
+          "Collaborated with cross-functional teams to transform requirements into production-ready AI-enabled software features.",
+          "Built and deployed a full-stack AI web application for leadership coaching, role-play, and conversational feedback.",
+          "Built and deployed a responsive personal AI/robotics portfolio showcasing projects, technical skills, live demos, and engineering narrative."
+        ]
+      },
+      {
+        "id": "theme-3",
+        "label": "Cloud & Data",
+        "importance_score": 100,
+        "sentences": [
+          "Hands-on experience with React, JavaScript/TypeScript, Python, REST APIs, databases, cloud deployment, testing, debugging, and rapid product development across startup, education, robotics, and security environments.",
+          "Programming & Web: Python, JavaScript, TypeScript, React.js, HTML, CSS, Node.js, Java, SQL, REST APIs, JSON, Full-Stack Dev.",
+          "Databases & Cloud: PostgreSQL, MySQL, MongoDB, Supabase, Vercel, AWS Services, Azure AI Foundry, Docker, Database Design AI/ML: LLMs, prompt/context engineering, Groq, Ollama, Hugging Face, PyTorch, TensorFlow, Scikit-Learn, NLP, computer vision LLM & Development Tools: ChatGPT, Claude, GitHub Copilot, Cursor, Lovable, Groq, Ollama, prompt/context engineering, AI-assisted debugging, code generation, rapid prototyping, and workflow automation.",
+          "Full-Stack Development: Contributed to aiheadshotmasters.com, mastering TypeScript, Supabase (SQL), Vercel CI/CD, and Stripe integration."
+        ]
+      },
+      {
+        "id": "theme-26",
+        "label": "Artificial Intelligence",
+        "importance_score": 100,
+        "sentences": [
+          "Provided one-on-one guidance to students on resume optimization, LinkedIn branding, and career strategy, helping peers translate technical and non- technical experiences into compelling professional stories.",
+          "Designed and led professional development workshops (resume writing, interview prep, LinkedIn development, and networking) with student",
+          "Collaborated with campus organizations to co-develop workshops tailored for STEM, data science, and AI-focused students, aligning professional skills with industry expectations.",
+          "Gained practical experience in workshop design, instructional delivery, and stakeholder collaboration, strengthening ability to communicate complex ideas clearly to diverse audiences.",
+          "Gained real-world work experience by engaging with professionals, building connections, and adapting our development process to align with industry expectations.",
+          "Program Development: Collaborated with fellow members to design engaging opportunities for networking, learning, and professional growth."
+        ]
+      },
+      {
+        "id": "theme-45",
+        "label": "Robotics & Autonomy",
+        "importance_score": 100,
+        "sentences": [
+          "I contributed to projects involving lead-vehicle detection, lane behavior logic, driver monitoring integration, and perception-to-controller signal mapping.",
+          "I helped analyze how vehicle perception data could support steering-related decisions, lane-keeping behavior, and safer automated driving responses.",
+          "Developing and refining lateral-control logic tied to lane behavior and lead- vehicle awareness",
+          "Working with CAN-based vehicle signals to understand how perception and vehicle-state data interact",
+          "Assisting with driver monitoring logic and safety-related decision pathways",
+          "My work focused on understanding how driver state and attention can be used to improve automated driving behavior and overall vehicle safety.",
+          "I contributed to driver monitoring workflows involving driver awareness, safety logic, system requirements, and the connection between driver-state information and CAV decision-making.",
+          "Supporting driver monitoring logic for attention, readiness, and safety-related decision pathways",
+          "Helping define how driver-state outputs could interact with automated vehicle features",
+          "Reviewing requirements and test cases for driver monitoring functionality"
+        ]
+      },
+      {
+        "id": "theme-18",
+        "label": "Research",
+        "importance_score": 95,
+        "sentences": [
+          "Built a database-backed web application for lab access requests, schedule management, administrative workflows, and operational coordination.",
+          "Designed request, schedule, and admin workflows to support lab availability tracking for a student robotics organization.",
+          "Implemented Discord bot integration endpoints for lab status automation and team communication workflows."
+        ]
+      },
+      {
+        "id": "theme-21",
+        "label": "Impact",
+        "importance_score": 90,
+        "sentences": [
+          "I’m working toward an career centered on autonomous systems and high-impact automation; aspiring to develop technology that makes products smarter, operations faster, and teams more effective.",
+          "I’m / where I can help turn models and algorithms into reliable systems to drive measurable business impact through smarter decision-making, stronger automation, and technology people genuinely benefit from.",
+          "It also gave me hands-on experience working in a multidisciplinary engineering team where software, vehicle data, perception, and controls must come together reliably."
+        ]
+      },
+      {
+        "id": "theme-8",
+        "label": "Cloud & Data",
+        "importance_score": 78,
+        "sentences": [
+          "Built a Python pipeline to automate SPF, DKIM, and DMARC validation across DNS records for security analysis.",
+          "Scaled repetitive DNS security reviews into a data-processing/reporting workflow, accelerating analysis by roughly 40x.",
+          "Built Python scripts to automate domain checks, flag misconfigurations, and align results with industry standards."
+        ]
+      },
+      {
+        "id": "theme-11",
+        "label": "Research",
+        "importance_score": 77,
+        "sentences": [
+          "Automated deployment and maintenance workflows with Python and PowerShell to support a 50+ computer training fleet.",
+          "Automation & Lab Management: Scaled a 50+ computer rental fleet used for client trainings by over 50%, streamlining deployments with Python and PowerShell scripts to automate repetitive setup tasks."
+        ]
+      },
+      {
+        "id": "theme-25",
+        "label": "Cloud & Data",
+        "importance_score": 76,
+        "sentences": [
+          "Applied data-driven planning by aggregating research and analyzing engagement metrics to guide project direction, improve workflows, and align technology solutions with student leadership development goals.",
+          "Developed data-driven insights by tracking student engagement and workshop outcomes, applying an analytical mindset to evaluate program impact and refine content delivery."
+        ]
+      },
+      {
+        "id": "theme-37",
+        "label": "Key Contributions Key Contributions",
+        "importance_score": 74,
+        "sentences": [
+          "Key Contributions:",
+          "Key Contributions:",
+          "Key Contributions:",
+          "Key Contributions:"
+        ]
+      },
+      {
+        "id": "theme-12",
+        "label": "Artificial Intelligence",
+        "importance_score": 71,
+        "sentences": [
+          "AILA – AI Leadership Studio | aila-avatar.vercel.app",
+          "Designed, researched, and deployed an AI-powered “Leadership Avatar” platform, enabling scholars and participants to strengthen leadership and interpersonal skills through simulated, interactive role-play experiences."
+        ]
+      },
+      {
+        "id": "theme-15",
+        "label": "Software Engineering",
+        "importance_score": 70,
+        "sentences": [
+          "Scammantha – Scam Training Simulator | scammantha.vercel.app",
+          "Built an interactive full-stack web application for scam-awareness training with user interaction and educational feedback.",
+          "Designed user-facing simulations to help users identify manipulation tactics such as tech support scams and gift-card fraud."
+        ]
+      },
+      {
+        "id": "theme-63",
+        "label": "Education",
+        "importance_score": 70,
+        "sentences": [
+          "Education Illinois Institute of Technology Bachelor's degree, Artificial Intelligence · (August 2023 - May 2027) Montgomery College Cloud Computing and Network Technology, Computer Science · (2020 - 2023)"
+        ]
+      },
+      {
+        "id": "theme-5",
+        "label": "Software Engineering",
+        "importance_score": 66,
+        "sentences": [
+          "Frontend Frameworks: Next.js, Responsive Design, Component-Based Architecture, Client-Side Routing, API-Driven Interfaces",
+          "Developed reusable React/Next.js-style UI sections for project pages, navigation, visual storytelling, and deployed application links."
+        ]
+      },
+      {
+        "id": "theme-22",
+        "label": "Leadership",
+        "importance_score": 66,
+        "sentences": [
+          "Led a cross-disciplinary team of engineers in developing innovative technologies to advance the mission of the Leadership Academy, applying agile methodologies to coordinate sprints, manage tasks, and ensure timely deliverables.",
+          "Served as a bridge between technical execution and organizational leadership, translating project requirements into actionable technical solutions that directly supported scholar growth and program impact."
+        ]
+      },
+      {
+        "id": "theme-29",
+        "label": "Education",
+        "importance_score": 66,
+        "sentences": [
+          "Partnered closely with university leadership to expand student engagement across Illinois Tech, contributing to major initiatives and establishing a visible presence as a trusted student leader and collaborator in career development efforts.",
+          "Successfully adapted to Illinois Tech’s transition to CampusGroups, learning the new platform, following its budgeting process, and updating documentation for future officers."
+        ]
+      }
+    ],
+    "image_analysis_count": 7
+  },
+  "brand_dna": {
+    "personality": [
+      "professional",
+      "friendly",
+      "credible",
+      "polished",
+      "modern"
+    ],
+    "color_direction": "Use #C91313 and #3477FE as the signature palette with premium neutral space.",
+    "typography": "Large confident display type, compact supporting labels, readable body copy.",
+    "spacing_philosophy": "Generous breathing room with dense, intentional cards only where useful.",
+    "animation_philosophy": "Tasteful scroll reveals, hover depth, and restrained motion that clarifies hierarchy.",
+    "photography_philosophy": "Images are storytelling devices placed near the concept they support.",
+    "shape_language": "Crisp cards, pill CTAs, layered panels, subtle glass depth.",
+    "interaction_philosophy": "Every action is a premium button; every hover state communicates affordance."
+  },
+  "visual_language": {
+    "name": "Contemporary magazine profile",
+    "archetype": "image_led_portfolio",
+    "rationale": "Image-led creative/media portfolio: image-forward hero, gallery-led layout, visual project cards with minimal copy, and restrained typography that lets uploaded media lead."
+  },
+  "ux_storyboard": [
+    "identity-first hero with clear memory hook",
+    "personal narrative and engineering focus",
+    "featured work as evidence of capability",
+    "experience, stack, and achievements build credibility",
+    "media reinforces the story instead of decorating it",
+    "premium contact panel closes with clear next actions"
+  ],
+  "layout_blueprint": {
+    "layout_style": "cinematic-portrait-hero",
+    "section_rhythm": "premium-hero -> featured-project-bento -> project-spotlight-cards -> conversion-service-cards -> experience-timeline -> skill-constellation -> intentional-media-gallery -> premium-contact-cta-panel",
+    "variation_seed": "201afaf1e5ae"
+  },
+  "component_selection": [
+    "premium-hero",
+    "featured-project-bento",
+    "project-spotlight-cards",
+    "conversion-service-cards",
+    "experience-timeline",
+    "skill-constellation",
+    "intentional-media-gallery",
+    "premium-contact-cta-panel"
+  ],
+  "motion_plan": [
+    "intersection-observer reveals",
+    "button hover lift",
+    "card depth on hover",
+    "active navigation tracking",
+    "gallery hover focus"
+  ],
+  "design_critique": {
+    "target_score": 9.8,
+    "template_resemblance_max": 2,
+    "must_regenerate_below": 9.5
+  },
+  "source_facts": [
+    {
+      "fact": "AI Engineer and Full-Stack Developer focused on designing, developing, and maintaining scalable web applications, backend services, and AI-powered software solutions.",
+      "evidence_excerpt": "AI Engineer and Full-Stack Developer focused on designing, developing, and maintaining scalable web applications, backend services, and AI-powered software solutions."
+    },
+    {
+      "fact": "Hands-on experience with React, JavaScript/TypeScript, Python, REST APIs, databases, cloud deployment, testing, debugging, and rapid product development across startup, education, robotics, and security environments.",
+      "evidence_excerpt": "Hands-on experience with React, JavaScript/TypeScript, Python, REST APIs, databases, cloud deployment, testing, debugging, and rapid product development across startup, education, robotics, and security environments."
+    },
+    {
+      "fact": "Programming & Web: Python, JavaScript, TypeScript, React.js, HTML, CSS, Node.js, Java, SQL, REST APIs, JSON, Full-Stack Dev.",
+      "evidence_excerpt": "Programming & Web: Python, JavaScript, TypeScript, React.js, HTML, CSS, Node.js, Java, SQL, REST APIs, JSON, Full-Stack Dev."
+    },
+    {
+      "fact": "Databases & Cloud: PostgreSQL, MySQL, MongoDB, Supabase, Vercel, AWS Services, Azure AI Foundry, Docker, Database Design AI/ML: LLMs, prompt/context engineering, Groq, Ollama, Hugging Face, PyTorch, TensorFlow, Scikit-Learn, NLP, computer vision LLM & Development Tools: ChatGPT, Claude, GitHub Copilot, Cursor,…",
+      "evidence_excerpt": "Databases & Cloud: PostgreSQL, MySQL, MongoDB, Supabase, Vercel, AWS Services, Azure AI Foundry, Docker, Database Design AI/ML: LLMs, prompt/context engineering, Groq, Ollama, Hugging Face, PyTorch, TensorFlow, Scikit-Learn, NLP, computer vision LLM & Development Tools: ChatGPT, Claude, GitHub Copilot, Cursor,…"
+    },
+    {
+      "fact": "Product & Collaboration: Cross-functional collaboration, technical communication, ambiguity and stakeholder management.",
+      "evidence_excerpt": "Product & Collaboration: Cross-functional collaboration, technical communication, ambiguity and stakeholder management."
+    },
+    {
+      "fact": "Frontend Frameworks: Next.js, Responsive Design, Component-Based Architecture, Client-Side Routing, API-Driven Interfaces",
+      "evidence_excerpt": "Frontend Frameworks: Next.js, Responsive Design, Component-Based Architecture, Client-Side Routing, API-Driven Interfaces"
+    },
+    {
+      "fact": "Machine Learning Engineer – Grupo Eloria",
+      "evidence_excerpt": "Machine Learning Engineer – Grupo Eloria"
+    },
+    {
+      "fact": "Built and deployed a full-stack AI web application MVP in one week through rapid prototyping, agile iteration, and feedback-driven development.",
+      "evidence_excerpt": "Built and deployed a full-stack AI web application MVP in one week through rapid prototyping, agile iteration, and feedback-driven development."
+    },
+    {
+      "fact": "Worked with the CTO to evaluate scalable AI architecture, AWS infrastructure, backend services, and data-flow feasibility.",
+      "evidence_excerpt": "Worked with the CTO to evaluate scalable AI architecture, AWS infrastructure, backend services, and data-flow feasibility."
+    },
+    {
+      "fact": "Contributed to technical planning across AI features, cloud infrastructure, architecture, and deployment constraints.",
+      "evidence_excerpt": "Contributed to technical planning across AI features, cloud infrastructure, architecture, and deployment constraints."
+    },
+    {
+      "fact": "Used LLM tools and AI-assisted workflows to accelerate experimentation, debugging, and prototype development.",
+      "evidence_excerpt": "Used LLM tools and AI-assisted workflows to accelerate experimentation, debugging, and prototype development."
+    },
+    {
+      "fact": "Software Automation Engineer (Contractor Position) – Technology Transition Paradigm (TTP)",
+      "evidence_excerpt": "Software Automation Engineer (Contractor Position) – Technology Transition Paradigm (TTP)"
+    },
+    {
+      "fact": "Built a Python pipeline to automate SPF, DKIM, and DMARC validation across DNS records for security analysis.",
+      "evidence_excerpt": "Built a Python pipeline to automate SPF, DKIM, and DMARC validation across DNS records for security analysis."
+    },
+    {
+      "fact": "Scaled repetitive DNS security reviews into a data-processing/reporting workflow, accelerating analysis by roughly 40x.",
+      "evidence_excerpt": "Scaled repetitive DNS security reviews into a data-processing/reporting workflow, accelerating analysis by roughly 40x."
+    },
+    {
+      "fact": "Integrated a dark web monitoring API by learning documentation, implementing logic, and adding breach-intelligence data.",
+      "evidence_excerpt": "Integrated a dark web monitoring API by learning documentation, implementing logic, and adding breach-intelligence data."
+    },
+    {
+      "fact": "Reported progress to technical and executive stakeholders while translating security needs into automation tools.",
+      "evidence_excerpt": "Reported progress to technical and executive stakeholders while translating security needs into automation tools."
+    },
+    {
+      "fact": "AI Software Development Intern – OfficePro, Inc.",
+      "evidence_excerpt": "AI Software Development Intern – OfficePro, Inc."
+    },
+    {
+      "fact": "Prototyped AI-powered instructional software using Azure AI Foundry, Python, and cloud-based AI services.",
+      "evidence_excerpt": "Prototyped AI-powered instructional software using Azure AI Foundry, Python, and cloud-based AI services."
+    },
+    {
+      "fact": "Automated deployment and maintenance workflows with Python and PowerShell to support a 50+ computer training fleet.",
+      "evidence_excerpt": "Automated deployment and maintenance workflows with Python and PowerShell to support a 50+ computer training fleet."
+    }
+  ],
+  "must_include_facts": [
+    "AI Engineer and Full-Stack Developer focused on designing, developing, and maintaining scalable web applications, backend services, and AI-powered software solutions.",
+    "Hands-on experience with React, JavaScript/TypeScript, Python, REST APIs, databases, cloud deployment, testing, debugging, and rapid product development across startup, education, robotics, and security environments.",
+    "Programming & Web: Python, JavaScript, TypeScript, React.js, HTML, CSS, Node.js, Java, SQL, REST APIs, JSON, Full-Stack Dev.",
+    "Databases & Cloud: PostgreSQL, MySQL, MongoDB, Supabase, Vercel, AWS Services, Azure AI Foundry, Docker, Database Design AI/ML: LLMs, prompt/context engineering, Groq, Ollama, Hugging Face, PyTorch, TensorFlow, Scikit-Learn, NLP, computer vision LLM & Development Tools: ChatGPT, Claude, GitHub Copilot, Cursor,…",
+    "Product & Collaboration: Cross-functional collaboration, technical communication, ambiguity and stakeholder management.",
+    "Frontend Frameworks: Next.js, Responsive Design, Component-Based Architecture, Client-Side Routing, API-Driven Interfaces",
+    "Machine Learning Engineer – Grupo Eloria",
+    "Built and deployed a full-stack AI web application MVP in one week through rapid prototyping, agile iteration, and feedback-driven development.",
+    "Worked with the CTO to evaluate scalable AI architecture, AWS infrastructure, backend services, and data-flow feasibility.",
+    "Contributed to technical planning across AI features, cloud infrastructure, architecture, and deployment constraints.",
+    "Used LLM tools and AI-assisted workflows to accelerate experimentation, debugging, and prototype development.",
+    "Software Automation Engineer (Contractor Position) – Technology Transition Paradigm (TTP)",
+    "Built a Python pipeline to automate SPF, DKIM, and DMARC validation across DNS records for security analysis.",
+    "Scaled repetitive DNS security reviews into a data-processing/reporting workflow, accelerating analysis by roughly 40x.",
+    "Integrated a dark web monitoring API by learning documentation, implementing logic, and adding breach-intelligence data.",
+    "Reported progress to technical and executive stakeholders while translating security needs into automation tools.",
+    "AI Software Development Intern – OfficePro, Inc.",
+    "Prototyped AI-powered instructional software using Azure AI Foundry, Python, and cloud-based AI services.",
+    "Automated deployment and maintenance workflows with Python and PowerShell to support a 50+ computer training fleet."
+  ],
+  "project_cards": [
+    {
+      "title": "Built and deployed a full",
+      "description": "Built and deployed a full-stack AI web application MVP in one week through rapid prototyping, agile iteration, and feedback-driven development.",
+      "details": [
+        "Built and deployed a full-stack AI web application MVP in one week through rapid prototyping, agile iteration, and feedback-driven development."
+      ],
+      "evidence_excerpt": "Built and deployed a full-stack AI web application MVP in one week through rapid prototyping, agile iteration, and feedback-driven development.",
+      "problem": "",
+      "solution": "",
+      "technologies": [],
+      "results": "",
+      "github": "",
+      "live_demo": "",
+      "ranking": {
+        "score": 9,
+        "original_index": 0,
+        "dimensions": {
+          "technical_complexity": 3,
+          "visual_assets": 2,
+          "leadership": 0,
+          "innovation": 0,
+          "awards": 0,
+          "industry_relevance": 2,
+          "impact": 0,
+          "source_prominence": 2
+        }
+      }
+    },
+    {
+      "title": "Scaled repetitive DNS security reviews into a data",
+      "description": "Scaled repetitive DNS security reviews into a data-processing/reporting workflow, accelerating analysis by roughly 40x.",
+      "details": [
+        "Scaled repetitive DNS security reviews into a data-processing/reporting workflow, accelerating analysis by roughly 40x."
+      ],
+      "evidence_excerpt": "Scaled repetitive DNS security reviews into a data-processing/reporting workflow, accelerating analysis by roughly 40x.",
+      "problem": "",
+      "solution": "",
+      "technologies": [],
+      "results": "",
+      "github": "",
+      "live_demo": "",
+      "ranking": {
+        "score": 8,
+        "original_index": 2,
+        "dimensions": {
+          "technical_complexity": 3,
+          "visual_assets": 0,
+          "leadership": 0,
+          "innovation": 0,
+          "awards": 0,
+          "industry_relevance": 0,
+          "impact": 3,
+          "source_prominence": 2
+        }
+      }
+    },
+    {
+      "title": "Built a Python pipeline to automate SPF, DKIM, and DMARC validation across DNS records…",
+      "description": "Built a Python pipeline to automate SPF, DKIM, and DMARC validation across DNS records for security analysis.",
+      "details": [
+        "Built a Python pipeline to automate SPF, DKIM, and DMARC validation across DNS records for security analysis."
+      ],
+      "evidence_excerpt": "Built a Python pipeline to automate SPF, DKIM, and DMARC validation across DNS records for security analysis.",
+      "problem": "",
+      "solution": "",
+      "technologies": [],
+      "results": "",
+      "github": "",
+      "live_demo": "",
+      "ranking": {
+        "score": 3,
+        "original_index": 1,
+        "dimensions": {
+          "technical_complexity": 3,
+          "visual_assets": 0,
+          "leadership": 0,
+          "innovation": 0,
+          "awards": 0,
+          "industry_relevance": 0,
+          "impact": 0,
+          "source_prominence": 0
+        }
+      }
+    }
+  ],
+  "experience_groups": [
+    {
+      "organization": "Grupo Eloria",
+      "roles": [
+        {
+          "role": "Machine Learning Engineer",
+          "dates": "",
+          "bullets": [
+            "Built and deployed a full-stack AI web application MVP in one week through rapid prototyping, agile iteration, and feedback-driven development.",
+            "Worked with the CTO to evaluate scalable AI architecture, AWS infrastructure, backend services, and data-flow feasibility.",
+            "Contributed to technical planning across AI features, cloud infrastructure, architecture, and deployment constraints.",
+            "Used LLM tools and AI-assisted workflows to accelerate experimentation, debugging, and prototype development."
+          ],
+          "challenge": "",
+          "actions": [
+            "Built and deployed a full-stack AI web application MVP in one week through rapid prototyping, agile iteration, and feedback-driven development.",
+            "Worked with the CTO to evaluate scalable AI architecture, AWS infrastructure, backend services, and data-flow feasibility.",
+            "Contributed to technical planning across AI features, cloud infrastructure, architecture, and deployment constraints.",
+            "Used LLM tools and AI-assisted workflows to accelerate experimentation, debugging, and prototype development."
+          ],
+          "technologies": [],
+          "impact": "",
+          "lessons": "",
+          "metrics": [],
+          "media": [],
+          "links": [],
+          "relevant_projects": []
+        }
+      ]
+    },
+    {
+      "organization": "Technology Transition Paradigm (TTP)",
+      "roles": [
+        {
+          "role": "Software Automation Engineer (Contractor Position)",
+          "dates": "",
+          "bullets": [
+            "Built a Python pipeline to automate SPF, DKIM, and DMARC validation across DNS records for security analysis.",
+            "Scaled repetitive DNS security reviews into a data-processing/reporting workflow, accelerating analysis by roughly 40x.",
+            "Integrated a dark web monitoring API by learning documentation, implementing logic, and adding breach-intelligence data.",
+            "Reported progress to technical and executive stakeholders while translating security needs into automation tools.",
+            "Prototyped AI-powered instructional software using Azure AI Foundry, Python, and cloud-based AI services.",
+            "Automated deployment and maintenance workflows with Python and PowerShell to support a 50+ computer training fleet.",
+            "Collaborated with cross-functional teams to transform requirements into production-ready AI-enabled software features."
+          ],
+          "challenge": "",
+          "actions": [
+            "Built a Python pipeline to automate SPF, DKIM, and DMARC validation across DNS records for security analysis.",
+            "Scaled repetitive DNS security reviews into a data-processing/reporting workflow, accelerating analysis by roughly 40x.",
+            "Integrated a dark web monitoring API by learning documentation, implementing logic, and adding breach-intelligence data.",
+            "Reported progress to technical and executive stakeholders while translating security needs into automation tools.",
+            "Prototyped AI-powered instructional software using Azure AI Foundry, Python, and cloud-based AI services.",
+            "Automated deployment and maintenance workflows with Python and PowerShell to support a 50+ computer training fleet.",
+            "Collaborated with cross-functional teams to transform requirements into production-ready AI-enabled software features."
+          ],
+          "technologies": [],
+          "impact": "",
+          "lessons": "",
+          "metrics": [],
+          "media": [],
+          "links": [],
+          "relevant_projects": []
+        }
+      ]
+    },
+    {
+      "organization": "AI Leadership Studio",
+      "roles": [
+        {
+          "role": "AILA",
+          "dates": "",
+          "bullets": [
+            "Built and deployed a full-stack AI web application for leadership coaching, role-play, and conversational feedback.",
+            "Integrated Groq-hosted LLM inference into a user-facing workflow with scenario presets, text input, microphone/audio interaction, and coaching views.",
+            "Designed privacy-aware app behavior with browser-session conversation handling and serverless API-based AI processing."
+          ],
+          "challenge": "",
+          "actions": [
+            "Built and deployed a full-stack AI web application for leadership coaching, role-play, and conversational feedback.",
+            "Integrated Groq-hosted LLM inference into a user-facing workflow with scenario presets, text input, microphone/audio interaction, and coaching views.",
+            "Designed privacy-aware app behavior with browser-session conversation handling and serverless API-based AI processing."
+          ],
+          "technologies": [],
+          "impact": "",
+          "lessons": "",
+          "metrics": [],
+          "media": [],
+          "links": [],
+          "relevant_projects": []
+        }
+      ]
+    },
+    {
+      "organization": "Scam Training Simulator",
+      "roles": [
+        {
+          "role": "Scammantha",
+          "dates": "",
+          "bullets": [
+            "Built an interactive full-stack web application for scam-awareness training with user interaction and educational feedback.",
+            "Designed user-facing simulations to help users identify manipulation tactics such as tech support scams and gift-card fraud.",
+            "Created an immersive training interface combining scenario logic, UI state, user decisions, and educational feedback.",
+            "Built a database-backed web application for lab access requests, schedule management, administrative workflows, and operational coordination.",
+            "Designed request, schedule, and admin workflows to support lab availability tracking for a student robotics organization.",
+            "Implemented Discord bot integration endpoints for lab status automation and team communication workflows."
+          ],
+          "challenge": "",
+          "actions": [
+            "Built an interactive full-stack web application for scam-awareness training with user interaction and educational feedback.",
+            "Designed user-facing simulations to help users identify manipulation tactics such as tech support scams and gift-card fraud.",
+            "Created an immersive training interface combining scenario logic, UI state, user decisions, and educational feedback.",
+            "Built a database-backed web application for lab access requests, schedule management, administrative workflows, and operational coordination.",
+            "Designed request, schedule, and admin workflows to support lab availability tracking for a student robotics organization.",
+            "Implemented Discord bot integration endpoints for lab status automation and team communication workflows."
+          ],
+          "technologies": [],
+          "impact": "",
+          "lessons": "",
+          "metrics": [],
+          "media": [],
+          "links": [],
+          "relevant_projects": []
+        }
+      ]
+    },
+    {
+      "organization": "danish-portfolio-orpin-nine.vercel.app",
+      "roles": [
+        {
+          "role": "Personal Portfolio",
+          "dates": "",
+          "bullets": [
+            "Built and deployed a responsive personal AI/robotics portfolio showcasing projects, technical skills, live demos, and engineering narrative.",
+            "Developed reusable React/Next.js-style UI sections for project pages, navigation, visual storytelling, and deployed application links."
+          ],
+          "challenge": "",
+          "actions": [
+            "Built and deployed a responsive personal AI/robotics portfolio showcasing projects, technical skills, live demos, and engineering narrative.",
+            "Developed reusable React/Next.js-style UI sections for project pages, navigation, visual storytelling, and deployed application links."
+          ],
+          "technologies": [],
+          "impact": "",
+          "lessons": "",
+          "metrics": [],
+          "media": [],
+          "links": [],
+          "relevant_projects": []
+        }
+      ]
+    }
+  ],
+  "skill_categories": [
+    {
+      "name": "Programming",
+      "items": [
+        "Python",
+        "JavaScript",
+        "TypeScript",
+        "React.js",
+        "HTML",
+        "CSS",
+        "Node.js",
+        "Java",
+        "SQL",
+        "REST APIs",
+        "JSON",
+        "Full-Stack Dev"
+      ]
+    },
+    {
+      "name": "Leadership",
+      "items": [
+        "Cross-functional collaboration",
+        "technical communication",
+        "ambiguity and stakeholder management",
+        "Enhanced organizational efficiency by creating structured…",
+        "financial processes",
+        "and technical training pipelines"
+      ]
+    },
+    {
+      "name": "Full-Stack Development",
+      "items": [
+        "Next.js",
+        "Responsive Design",
+        "Component-Based Architecture",
+        "Client-Side Routing",
+        "API-Driven Interfaces"
+      ]
+    }
+  ],
+  "service_cards": [
+    {
+      "title": "AI Engineer and Full",
+      "description": "AI Engineer and Full-Stack Developer focused on designing, developing, and maintaining scalable web applications, backend services, and AI-powered software solutions.",
+      "details": [
+        "AI Engineer and Full-Stack Developer focused on designing, developing, and maintaining scalable web applications, backend services, and AI-powered software solutions."
+      ],
+      "evidence_excerpt": "AI Engineer and Full-Stack Developer focused on designing, developing, and maintaining scalable web applications, backend services, and AI-powered software solutions."
+    },
+    {
+      "title": "Hands",
+      "description": "Hands-on experience with React, JavaScript/TypeScript, Python, REST APIs, databases, cloud deployment, testing, debugging, and rapid product development across startup, education, robotics, and security environments.",
+      "details": [
+        "Hands-on experience with React, JavaScript/TypeScript, Python, REST APIs, databases, cloud deployment, testing, debugging, and rapid product development across startup, education, robotics, and security environments."
+      ],
+      "evidence_excerpt": "Hands-on experience with React, JavaScript/TypeScript, Python, REST APIs, databases, cloud deployment, testing, debugging, and rapid product development across startup, education, robotics, and security environments."
+    },
+    {
+      "title": "Databases & Cloud",
+      "description": "Databases & Cloud: PostgreSQL, MySQL, MongoDB, Supabase, Vercel, AWS Services, Azure AI Foundry, Docker, Database Design AI/ML: LLMs, prompt/context engineering, Groq, Ollama, Hugging Face, PyTorch, TensorFlow, Scikit-Learn, NLP, computer vision LLM & Development Tools: ChatGPT, Claude, GitHub Copilot, Cursor,…",
+      "details": [
+        "Databases & Cloud: PostgreSQL, MySQL, MongoDB, Supabase, Vercel, AWS Services, Azure AI Foundry, Docker, Database Design AI/ML: LLMs, prompt/context engineering, Groq, Ollama, Hugging Face, PyTorch, TensorFlow, Scikit-Learn, NLP, computer vision LLM & Development Tools: ChatGPT, Claude, GitHub Copilot, Cursor,…"
+      ],
+      "evidence_excerpt": "Databases & Cloud: PostgreSQL, MySQL, MongoDB, Supabase, Vercel, AWS Services, Azure AI Foundry, Docker, Database Design AI/ML: LLMs, prompt/context engineering, Groq, Ollama, Hugging Face, PyTorch, TensorFlow, Scikit-Learn, NLP, computer vision LLM & Development Tools: ChatGPT, Claude, GitHub Copilot, Cursor,…"
+    },
+    {
+      "title": "Product & Collaboration",
+      "description": "Product & Collaboration: Cross-functional collaboration, technical communication, ambiguity and stakeholder management.",
+      "details": [
+        "Product & Collaboration: Cross-functional collaboration, technical communication, ambiguity and stakeholder management."
+      ],
+      "evidence_excerpt": "Product & Collaboration: Cross-functional collaboration, technical communication, ambiguity and stakeholder management."
+    },
+    {
+      "title": "Frontend Frameworks",
+      "description": "Frontend Frameworks: Next.js, Responsive Design, Component-Based Architecture, Client-Side Routing, API-Driven Interfaces",
+      "details": [
+        "Frontend Frameworks: Next.js, Responsive Design, Component-Based Architecture, Client-Side Routing, API-Driven Interfaces"
+      ],
+      "evidence_excerpt": "Frontend Frameworks: Next.js, Responsive Design, Component-Based Architecture, Client-Side Routing, API-Driven Interfaces"
+    },
+    {
+      "title": "Worked with the CTO to evaluate scalable AI architecture, AWS infrastructure, backend…",
+      "description": "Worked with the CTO to evaluate scalable AI architecture, AWS infrastructure, backend services, and data-flow feasibility.",
+      "details": [
+        "Worked with the CTO to evaluate scalable AI architecture, AWS infrastructure, backend services, and data-flow feasibility."
+      ],
+      "evidence_excerpt": "Worked with the CTO to evaluate scalable AI architecture, AWS infrastructure, backend services, and data-flow feasibility."
+    },
+    {
+      "title": "Prototyped AI",
+      "description": "Prototyped AI-powered instructional software using Azure AI Foundry, Python, and cloud-based AI services.",
+      "details": [
+        "Prototyped AI-powered instructional software using Azure AI Foundry, Python, and cloud-based AI services."
+      ],
+      "evidence_excerpt": "Prototyped AI-powered instructional software using Azure AI Foundry, Python, and cloud-based AI services."
+    },
+    {
+      "title": "Automated deployment and maintenance workflows with Python and PowerShell to support a…",
+      "description": "Automated deployment and maintenance workflows with Python and PowerShell to support a 50+ computer training fleet.",
+      "details": [
+        "Automated deployment and maintenance workflows with Python and PowerShell to support a 50+ computer training fleet."
+      ],
+      "evidence_excerpt": "Automated deployment and maintenance workflows with Python and PowerShell to support a 50+ computer training fleet."
+    }
+  ],
+  "audience_segments": [
+    {
+      "title": "Frontend Frameworks",
+      "description": "Frontend Frameworks: Next.js, Responsive Design, Component-Based Architecture, Client-Side Routing, API-Driven Interfaces",
+      "details": [
+        "Frontend Frameworks: Next.js, Responsive Design, Component-Based Architecture, Client-Side Routing, API-Driven Interfaces"
+      ],
+      "evidence_excerpt": "Frontend Frameworks: Next.js, Responsive Design, Component-Based Architecture, Client-Side Routing, API-Driven Interfaces"
+    },
+    {
+      "title": "Built a Python pipeline to automate SPF, DKIM, and DMARC validation across DNS records…",
+      "description": "Built a Python pipeline to automate SPF, DKIM, and DMARC validation across DNS records for security analysis.",
+      "details": [
+        "Built a Python pipeline to automate SPF, DKIM, and DMARC validation across DNS records for security analysis."
+      ],
+      "evidence_excerpt": "Built a Python pipeline to automate SPF, DKIM, and DMARC validation across DNS records for security analysis."
+    }
+  ],
+  "differentiators": [
+    {
+      "title": "Built and deployed a full",
+      "description": "Built and deployed a full-stack AI web application MVP in one week through rapid prototyping, agile iteration, and feedback-driven development.",
+      "details": [
+        "Built and deployed a full-stack AI web application MVP in one week through rapid prototyping, agile iteration, and feedback-driven development."
+      ],
+      "evidence_excerpt": "Built and deployed a full-stack AI web application MVP in one week through rapid prototyping, agile iteration, and feedback-driven development."
+    },
+    {
+      "title": "Built a Python pipeline to automate SPF, DKIM, and DMARC validation across DNS records…",
+      "description": "Built a Python pipeline to automate SPF, DKIM, and DMARC validation across DNS records for security analysis.",
+      "details": [
+        "Built a Python pipeline to automate SPF, DKIM, and DMARC validation across DNS records for security analysis."
+      ],
+      "evidence_excerpt": "Built a Python pipeline to automate SPF, DKIM, and DMARC validation across DNS records for security analysis."
+    },
+    {
+      "title": "Automated deployment and maintenance workflows with Python and PowerShell to support a…",
+      "description": "Automated deployment and maintenance workflows with Python and PowerShell to support a 50+ computer training fleet.",
+      "details": [
+        "Automated deployment and maintenance workflows with Python and PowerShell to support a 50+ computer training fleet."
+      ],
+      "evidence_excerpt": "Automated deployment and maintenance workflows with Python and PowerShell to support a 50+ computer training fleet."
+    }
+  ],
+  "faq_items": [
+    {
+      "question": "What is the main professional focus?",
+      "answer": "AI Engineer and Full-Stack Developer focused on designing, developing, and maintaining scalable web applications, backend services, and AI-powered software solutions. Hands-on experience with React, JavaScript/TypeScript, Python, REST APIs, databases, cloud deployment, testing, debugging, and rapid product development across startup, education, robotics, and security environments."
+    },
+    {
+      "question": "Which technical areas and tools are represented?",
+      "answer": "Programming: Python, JavaScript, TypeScript, React.js, HTML, CSS. Leadership: Cross-functional collaboration, technical communication, ambiguity and stakeholder management, Enhanced organizational efficiency by creating structured…, financial processes, and technical training pipelines. Full-Stack Development: Next.js, Responsive Design, Component-Based Architecture, Client-Side Routing, API-Driven Interfaces."
+    },
+    {
+      "question": "What professional experience informs this work?",
+      "answer": "Machine Learning Engineer at Grupo Eloria. Software Automation Engineer (Contractor Position) at Technology Transition Paradigm (TTP). AILA at AI Leadership Studio. Scammantha at Scam Training Simulator."
+    },
+    {
+      "question": "What kinds of projects are featured?",
+      "answer": "Built and deployed a full: Built and deployed a full-stack AI web application MVP in one week through rapid prototyping, agile iteration, and feedback-driven development. Built a Python pipeline to automate SPF, DKIM, and DMARC validation across DNS records…: Built a Python pipeline to automate SPF, DKIM, and DMARC validation across DNS records for security analysis. Scaled repetitive DNS security reviews into a data: Scaled repetitive DNS security reviews into a data-processing/reporting workflow, accelerating analysis by roughly 40x."
+    },
+    {
+      "question": "What evidence of impact is available?",
+      "answer": "Built and deployed a full-stack AI web application MVP in one week through rapid prototyping, agile iteration, and feedback-driven development. Automated deployment and maintenance workflows with Python and PowerShell to support a 50+ computer training fleet."
+    },
+    {
+      "question": "What education or training supports the work?",
+      "answer": "Hands-on experience with React, JavaScript/TypeScript, Python, REST APIs, databases, cloud deployment, testing, debugging, and rapid product development across startup, education, robotics, and security environments. Automated deployment and maintenance workflows with Python and PowerShell to support a 50+ computer training fleet."
+    },
+    {
+      "question": "What research or innovation themes appear?",
+      "answer": "Hands-on experience with React, JavaScript/TypeScript, Python, REST APIs, databases, cloud deployment, testing, debugging, and rapid product development across startup, education, robotics, and security environments. Machine Learning Engineer – Grupo Eloria Used LLM tools and AI-assisted workflows to accelerate experimentation, debugging, and prototype development."
+    },
+    {
+      "question": "What makes the work distinctive?",
+      "answer": "Built and deployed a full-stack AI web application MVP in one week through rapid prototyping, agile iteration, and feedback-driven development. Built a Python pipeline to automate SPF, DKIM, and DMARC validation across DNS records for security analysis. Automated deployment and maintenance workflows with Python and PowerShell to support a 50+ computer training fleet."
+    },
+    {
+      "question": "How are projects carried from idea to outcome?",
+      "answer": "Built and deployed a full-stack AI web application MVP in one week through rapid prototyping, agile iteration, and feedback-driven development. Built a Python pipeline to automate SPF, DKIM, and DMARC validation across DNS records for security analysis. Scaled repetitive DNS security reviews into a data-processing/reporting workflow, accelerating analysis by roughly 40x."
+    }
+  ],
+  "do_not_include": [
+    "Do not include phone.",
+    "Do not include location.",
+    "Do not invent names, employers, headlines, taglines, summaries, skills, locations, services, education, experience, metrics, or contact details."
+  ],
+  "generation_instructions": {
+    "selected_purpose": {
+      "key": "student",
+      "label": "Student / internship portfolio",
+      "guidance": "Prioritize education, projects, coursework, leadership, internships, technical skills, early-career potential, and recruiter-friendly proof."
+    },
+    "visual_style": {
+      "key": "technical",
+      "guidance": "Use a technical portfolio feel: systems, projects, proof points, diagrams/visual blocks, precise language, and strong color accents."
+    },
+    "customer_design_direction": "",
+    "selected_colors": {
+      "color1": "#C91313",
+      "color2": "#3477FE"
+    },
+    "creative_preferences": {
+      "interaction_style": "rich",
+      "mouse_effects": "light",
+      "scroll_animations": "cinematic",
+      "card_style": "glass",
+      "section_density": "compact",
+      "animation_style": "creative",
+      "accent_style": "vibrant"
+    },
+    "input_intelligence": {
+      "available": true,
+      "pipeline": [
+        "sentence_embeddings",
+        "semantic_clustering",
+        "topic_extraction",
+        "entity_linking",
+        "importance_ranking",
+        "vision_understanding"
+      ],
+      "semantic_clusters": [
+        {
+          "id": "theme-2",
+          "label": "Artificial Intelligence",
+          "importance_score": 100,
+          "sentences": [
+            "AI Engineer and Full-Stack Developer focused on designing, developing, and maintaining scalable web applications, backend services, and AI-powered software solutions.",
+            "Built and deployed a full-stack AI web application MVP in one week through rapid prototyping, agile iteration, and feedback-driven development.",
+            "Worked with the CTO to evaluate scalable AI architecture, AWS infrastructure, backend services, and data-flow feasibility.",
+            "Contributed to technical planning across AI features, cloud infrastructure, architecture, and deployment constraints.",
+            "Used LLM tools and AI-assisted workflows to accelerate experimentation, debugging, and prototype development.",
+            "AI Software Development Intern – OfficePro, Inc.",
+            "Prototyped AI-powered instructional software using Azure AI Foundry, Python, and cloud-based AI services.",
+            "Collaborated with cross-functional teams to transform requirements into production-ready AI-enabled software features.",
+            "Built and deployed a full-stack AI web application for leadership coaching, role-play, and conversational feedback.",
+            "Built and deployed a responsive personal AI/robotics portfolio showcasing projects, technical skills, live demos, and engineering narrative."
+          ]
+        },
+        {
+          "id": "theme-3",
+          "label": "Cloud & Data",
+          "importance_score": 100,
+          "sentences": [
+            "Hands-on experience with React, JavaScript/TypeScript, Python, REST APIs, databases, cloud deployment, testing, debugging, and rapid product development across startup, education, robotics, and security environments.",
+            "Programming & Web: Python, JavaScript, TypeScript, React.js, HTML, CSS, Node.js, Java, SQL, REST APIs, JSON, Full-Stack Dev.",
+            "Databases & Cloud: PostgreSQL, MySQL, MongoDB, Supabase, Vercel, AWS Services, Azure AI Foundry, Docker, Database Design AI/ML: LLMs, prompt/context engineering, Groq, Ollama, Hugging Face, PyTorch, TensorFlow, Scikit-Learn, NLP, computer vision LLM & Development Tools: ChatGPT, Claude, GitHub Copilot, Cursor, Lovable, Groq, Ollama, prompt/context engineering, AI-assisted debugging, code generation, rapid prototyping, and workflow automation.",
+            "Full-Stack Development: Contributed to aiheadshotmasters.com, mastering TypeScript, Supabase (SQL), Vercel CI/CD, and Stripe integration."
+          ]
+        },
+        {
+          "id": "theme-26",
+          "label": "Artificial Intelligence",
+          "importance_score": 100,
+          "sentences": [
+            "Provided one-on-one guidance to students on resume optimization, LinkedIn branding, and career strategy, helping peers translate technical and non- technical experiences into compelling professional stories.",
+            "Designed and led professional development workshops (resume writing, interview prep, LinkedIn development, and networking) with student",
+            "Collaborated with campus organizations to co-develop workshops tailored for STEM, data science, and AI-focused students, aligning professional skills with industry expectations.",
+            "Gained practical experience in workshop design, instructional delivery, and stakeholder collaboration, strengthening ability to communicate complex ideas clearly to diverse audiences.",
+            "Gained real-world work experience by engaging with professionals, building connections, and adapting our development process to align with industry expectations.",
+            "Program Development: Collaborated with fellow members to design engaging opportunities for networking, learning, and professional growth."
+          ]
+        },
+        {
+          "id": "theme-45",
+          "label": "Robotics & Autonomy",
+          "importance_score": 100,
+          "sentences": [
+            "I contributed to projects involving lead-vehicle detection, lane behavior logic, driver monitoring integration, and perception-to-controller signal mapping.",
+            "I helped analyze how vehicle perception data could support steering-related decisions, lane-keeping behavior, and safer automated driving responses.",
+            "Developing and refining lateral-control logic tied to lane behavior and lead- vehicle awareness",
+            "Working with CAN-based vehicle signals to understand how perception and vehicle-state data interact",
+            "Assisting with driver monitoring logic and safety-related decision pathways",
+            "My work focused on understanding how driver state and attention can be used to improve automated driving behavior and overall vehicle safety.",
+            "I contributed to driver monitoring workflows involving driver awareness, safety logic, system requirements, and the connection between driver-state information and CAV decision-making.",
+            "Supporting driver monitoring logic for attention, readiness, and safety-related decision pathways",
+            "Helping define how driver-state outputs could interact with automated vehicle features",
+            "Reviewing requirements and test cases for driver monitoring functionality"
+          ]
+        },
+        {
+          "id": "theme-18",
+          "label": "Research",
+          "importance_score": 95,
+          "sentences": [
+            "Built a database-backed web application for lab access requests, schedule management, administrative workflows, and operational coordination.",
+            "Designed request, schedule, and admin workflows to support lab availability tracking for a student robotics organization.",
+            "Implemented Discord bot integration endpoints for lab status automation and team communication workflows."
+          ]
+        },
+        {
+          "id": "theme-21",
+          "label": "Impact",
+          "importance_score": 90,
+          "sentences": [
+            "I’m working toward an career centered on autonomous systems and high-impact automation; aspiring to develop technology that makes products smarter, operations faster, and teams more effective.",
+            "I’m / where I can help turn models and algorithms into reliable systems to drive measurable business impact through smarter decision-making, stronger automation, and technology people genuinely benefit from.",
+            "It also gave me hands-on experience working in a multidisciplinary engineering team where software, vehicle data, perception, and controls must come together reliably."
+          ]
+        },
+        {
+          "id": "theme-8",
+          "label": "Cloud & Data",
+          "importance_score": 78,
+          "sentences": [
+            "Built a Python pipeline to automate SPF, DKIM, and DMARC validation across DNS records for security analysis.",
+            "Scaled repetitive DNS security reviews into a data-processing/reporting workflow, accelerating analysis by roughly 40x.",
+            "Built Python scripts to automate domain checks, flag misconfigurations, and align results with industry standards."
+          ]
+        },
+        {
+          "id": "theme-11",
+          "label": "Research",
+          "importance_score": 77,
+          "sentences": [
+            "Automated deployment and maintenance workflows with Python and PowerShell to support a 50+ computer training fleet.",
+            "Automation & Lab Management: Scaled a 50+ computer rental fleet used for client trainings by over 50%, streamlining deployments with Python and PowerShell scripts to automate repetitive setup tasks."
+          ]
+        },
+        {
+          "id": "theme-25",
+          "label": "Cloud & Data",
+          "importance_score": 76,
+          "sentences": [
+            "Applied data-driven planning by aggregating research and analyzing engagement metrics to guide project direction, improve workflows, and align technology solutions with student leadership development goals.",
+            "Developed data-driven insights by tracking student engagement and workshop outcomes, applying an analytical mindset to evaluate program impact and refine content delivery."
+          ]
+        },
+        {
+          "id": "theme-37",
+          "label": "Key Contributions Key Contributions",
+          "importance_score": 74,
+          "sentences": [
+            "Key Contributions:",
+            "Key Contributions:",
+            "Key Contributions:",
+            "Key Contributions:"
+          ]
+        },
+        {
+          "id": "theme-12",
+          "label": "Artificial Intelligence",
+          "importance_score": 71,
+          "sentences": [
+            "AILA – AI Leadership Studio | aila-avatar.vercel.app",
+            "Designed, researched, and deployed an AI-powered “Leadership Avatar” platform, enabling scholars and participants to strengthen leadership and interpersonal skills through simulated, interactive role-play experiences."
+          ]
+        },
+        {
+          "id": "theme-15",
+          "label": "Software Engineering",
+          "importance_score": 70,
+          "sentences": [
+            "Scammantha – Scam Training Simulator | scammantha.vercel.app",
+            "Built an interactive full-stack web application for scam-awareness training with user interaction and educational feedback.",
+            "Designed user-facing simulations to help users identify manipulation tactics such as tech support scams and gift-card fraud."
+          ]
+        },
+        {
+          "id": "theme-63",
+          "label": "Education",
+          "importance_score": 70,
+          "sentences": [
+            "Education Illinois Institute of Technology Bachelor's degree, Artificial Intelligence · (August 2023 - May 2027) Montgomery College Cloud Computing and Network Technology, Computer Science · (2020 - 2023)"
+          ]
+        },
+        {
+          "id": "theme-5",
+          "label": "Software Engineering",
+          "importance_score": 66,
+          "sentences": [
+            "Frontend Frameworks: Next.js, Responsive Design, Component-Based Architecture, Client-Side Routing, API-Driven Interfaces",
+            "Developed reusable React/Next.js-style UI sections for project pages, navigation, visual storytelling, and deployed application links."
+          ]
+        },
+        {
+          "id": "theme-22",
+          "label": "Leadership",
+          "importance_score": 66,
+          "sentences": [
+            "Led a cross-disciplinary team of engineers in developing innovative technologies to advance the mission of the Leadership Academy, applying agile methodologies to coordinate sprints, manage tasks, and ensure timely deliverables.",
+            "Served as a bridge between technical execution and organizational leadership, translating project requirements into actionable technical solutions that directly supported scholar growth and program impact."
+          ]
+        },
+        {
+          "id": "theme-29",
+          "label": "Education",
+          "importance_score": 66,
+          "sentences": [
+            "Partnered closely with university leadership to expand student engagement across Illinois Tech, contributing to major initiatives and establishing a visible presence as a trusted student leader and collaborator in career development efforts.",
+            "Successfully adapted to Illinois Tech’s transition to CampusGroups, learning the new platform, following its budgeting process, and updating documentation for future officers."
+          ]
+        }
+      ],
+      "entities": [
+        {
+          "name": "Built",
+          "mentions": 9,
+          "theme_ids": [
+            "theme-2",
+            "theme-45",
+            "theme-18",
+            "theme-8",
+            "theme-15"
+          ]
+        },
+        {
+          "name": "Designed",
+          "mentions": 8,
+          "theme_ids": [
+            "theme-2",
+            "theme-26",
+            "theme-45",
+            "theme-18",
+            "theme-15"
+          ]
+        },
+        {
+          "name": "Collaborated",
+          "mentions": 6,
+          "theme_ids": [
+            "theme-2",
+            "theme-26"
+          ]
+        },
+        {
+          "name": "Key",
+          "mentions": 4,
+          "theme_ids": [
+            "theme-37"
+          ]
+        },
+        {
+          "name": "Azure AI",
+          "mentions": 3,
+          "theme_ids": [
+            "theme-2",
+            "theme-3"
+          ]
+        },
+        {
+          "name": "Worked",
+          "mentions": 3,
+          "theme_ids": [
+            "theme-2"
+          ]
+        },
+        {
+          "name": "Python",
+          "mentions": 3,
+          "theme_ids": [
+            "theme-8",
+            "theme-11"
+          ]
+        },
+        {
+          "name": "Led",
+          "mentions": 3,
+          "theme_ids": [
+            "theme-2",
+            "theme-22"
+          ]
+        },
+        {
+          "name": "Leadership",
+          "mentions": 3,
+          "theme_ids": [
+            "theme-12",
+            "theme-22"
+          ]
+        },
+        {
+          "name": "Supporting",
+          "mentions": 3,
+          "theme_ids": [
+            "theme-45"
+          ]
+        },
+        {
+          "name": "CAV",
+          "mentions": 3,
+          "theme_ids": [
+            "theme-45"
+          ]
+        },
+        {
+          "name": "C++",
+          "mentions": 3,
+          "theme_ids": [
+            "theme-45"
+          ]
+        },
+        {
+          "name": "AI-powered",
+          "mentions": 2,
+          "theme_ids": [
+            "theme-2",
+            "theme-12"
+          ]
+        },
+        {
+          "name": "REST",
+          "mentions": 2,
+          "theme_ids": [
+            "theme-3"
+          ]
+        },
+        {
+          "name": "AWS",
+          "mentions": 2,
+          "theme_ids": [
+            "theme-2",
+            "theme-3"
+          ]
+        },
+        {
+          "name": "AI-assisted",
+          "mentions": 2,
+          "theme_ids": [
+            "theme-2",
+            "theme-3"
+          ]
+        },
+        {
+          "name": "Contributed",
+          "mentions": 2,
+          "theme_ids": [
+            "theme-2",
+            "theme-3"
+          ]
+        },
+        {
+          "name": "DNS",
+          "mentions": 2,
+          "theme_ids": [
+            "theme-8"
+          ]
+        },
+        {
+          "name": "Scaled",
+          "mentions": 2,
+          "theme_ids": [
+            "theme-8",
+            "theme-11"
+          ]
+        },
+        {
+          "name": "PowerShell",
+          "mentions": 2,
+          "theme_ids": [
+            "theme-11"
+          ]
+        },
+        {
+          "name": "Created",
+          "mentions": 2,
+          "theme_ids": []
+        },
+        {
+          "name": "Developed",
+          "mentions": 2,
+          "theme_ids": [
+            "theme-25",
+            "theme-5"
+          ]
+        },
+        {
+          "name": "Served",
+          "mentions": 2,
+          "theme_ids": [
+            "theme-22"
+          ]
+        },
+        {
+          "name": "LinkedIn",
+          "mentions": 2,
+          "theme_ids": [
+            "theme-26"
+          ]
+        },
+        {
+          "name": "Gained",
+          "mentions": 2,
+          "theme_ids": [
+            "theme-26"
+          ]
+        },
+        {
+          "name": "Illinois",
+          "mentions": 2,
+          "theme_ids": [
+            "theme-29"
+          ]
+        },
+        {
+          "name": "Enhanced",
+          "mentions": 2,
+          "theme_ids": []
+        },
+        {
+          "name": "Specific",
+          "mentions": 2,
+          "theme_ids": []
+        },
+        {
+          "name": "Working",
+          "mentions": 2,
+          "theme_ids": [
+            "theme-45"
+          ]
+        },
+        {
+          "name": "Sensor Fusion",
+          "mentions": 2,
+          "theme_ids": [
+            "theme-45"
+          ]
+        },
+        {
+          "name": "Authored",
+          "mentions": 2,
+          "theme_ids": []
+        },
+        {
+          "name": "P-TECH",
+          "mentions": 2,
+          "theme_ids": []
+        },
+        {
+          "name": "MAIN",
+          "mentions": 1,
+          "theme_ids": []
+        },
+        {
+          "name": "AI Engineer",
+          "mentions": 1,
+          "theme_ids": [
+            "theme-2"
+          ]
+        },
+        {
+          "name": "Full-Stack Developer",
+          "mentions": 1,
+          "theme_ids": [
+            "theme-2"
+          ]
+        },
+        {
+          "name": "Hands-on",
+          "mentions": 1,
+          "theme_ids": [
+            "theme-3"
+          ]
+        },
+        {
+          "name": "Programming",
+          "mentions": 1,
+          "theme_ids": [
+            "theme-3"
+          ]
+        },
+        {
+          "name": "Full-Stack Dev",
+          "mentions": 1,
+          "theme_ids": [
+            "theme-3"
+          ]
+        },
+        {
+          "name": "Databases",
+          "mentions": 1,
+          "theme_ids": [
+            "theme-3"
+          ]
+        },
+        {
+          "name": "Database Design",
+          "mentions": 1,
+          "theme_ids": [
+            "theme-3"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "field": "gallery",
+          "original_name": "itr-leadership.jpg",
+          "semantic_type": "professional_portrait",
+          "importance_score": 93,
+          "visual_quality": {
+            "width": 960,
+            "height": 960,
+            "megapixels": 0.92,
+            "resolution_score": 54,
+            "sharpness_score": 100,
+            "exposure_score": 77,
+            "overall_score": 75
+          },
+          "subject": "The image is an infographic titled \"Treasurer Danish Nadar - Artificial Intelligence\". It features a photo of a young man",
+          "scene": "The image is an infographic titled \"Treasurer Danish Nadar - Artificial Intelligence\". It features a photo of a young man in a suit and tie, with a smile on his face. He is standing in front of a computer screen with a red and black logo on the top left corner. On the right side of the image, there is a text that reads \"Why do you like being in the Robotics Club? I love learning new skills and experimenting with artificial intelligence. My skills alongside teams of opportunities with IITR has been a highlight of my university experience.\" Below the photo, there are two smaller images - one of a robot and the other of a car. The text is written in black and red font.",
+          "relationship_to_text": "MAIN SOURCE: Danish-Nadar_AI-Engineer-Resume_06-09-26 (1).pdf",
+          "relationship_score": 0.4606,
+          "recommended_placement": "hero",
+          "recommended_crop": "portrait crop; preserve the full face, shoulders, and natural headroom",
+          "caption": "The image is an infographic titled \"Treasurer Danish Nadar - Artificial Intelligence\". It features a photo of a young man in a suit and tie, with a smile on his face. He is standing in front of a computer screen with a red and black logo on the top left corner. On the right side of the image, there is a text that reads \"Why do you like being in the Robotics Club? I love learning new skills and experimenting with artificial intelligence. My skills alongside teams of opportunities with IITR has been a highlight of my university experience.\" Below the photo, there are two smaller images - one of a robot and the other of a car. The text is written in black and red font",
+          "subtitle": "MAIN SOURCE: Danish-Nadar_AI-Engineer-Resume_06-09-26 (1).pdf",
+          "priority": 93
+        },
+        {
+          "field": "headshot",
+          "original_name": "DN-Professional-Photo-Icon.png",
+          "semantic_type": "professional_portrait",
+          "importance_score": 85,
+          "visual_quality": {
+            "width": 500,
+            "height": 500,
+            "megapixels": 0.25,
+            "resolution_score": 38,
+            "sharpness_score": 49,
+            "exposure_score": 77,
+            "overall_score": 50
+          },
+          "subject": "The image is a portrait of a young man",
+          "scene": "The image is a portrait of a young man in a formal attire. He is wearing a black blazer, a maroon shirt, and a red and white checkered tie. He has dark hair and is wearing glasses. The man is smiling and looking directly at the camera. The background is blurred, but it appears to be an office or professional setting with a window and a plant visible.",
+          "relationship_to_text": "Designed, researched, and deployed an AI-powered “Leadership Avatar” platform, enabling scholars and participants to strengthen leadership and interpersonal skills through simulated, interactive role-play experiences.",
+          "relationship_score": 0.216,
+          "recommended_placement": "hero",
+          "recommended_crop": "portrait crop; preserve the full face, shoulders, and natural headroom",
+          "caption": "The image is a portrait of a young man in a formal attire. He is wearing a black blazer, a maroon shirt, and a red and white checkered tie. He has dark hair and is wearing glasses. The man is smiling and looking directly at the camera. The background is blurred, but it appears to be an office or professional setting with a window and a plant visible",
+          "subtitle": "Designed, researched, and deployed an AI-powered “Leadership Avatar” platform, enabling scholars and participants to strengthen leadership and interpersonal skills through simulated, interactive role-play experiences.",
+          "priority": 85
+        },
+        {
+          "field": "gallery",
+          "original_name": "starkhacks-observ-e-win.jpg",
+          "semantic_type": "logo_or_brand_asset",
+          "importance_score": 82,
+          "visual_quality": {
+            "width": 1920,
+            "height": 1273,
+            "megapixels": 2.44,
+            "resolution_score": 91,
+            "sharpness_score": 47,
+            "exposure_score": 68,
+            "overall_score": 71
+          },
+          "subject": "The image is a certificate of participation issued by the Humanoid Robot Club. The certificate is rectangular",
+          "scene": "The image is a certificate of participation issued by the Humanoid Robot Club. The certificate is rectangular in shape with a black border and a white background. On the left side of the certificate, there is a logo of the company \"Stark Hacks\" and on the right side, it reads \"Presented to Danish Nadar\". Below the logo, it says \"In recognition of your amazing creativity and builds at StarkHacks, the world's largest hardware hackathon. Thank you for helping build the future of hardware with 750+ of the top builders in the world.\" The certificate also has a signature at the bottom right corner that reads \"President, Humanoid Robotics Club\".",
+          "relationship_to_text": "MAIN SOURCE: Danish-Nadar_AI-Engineer-Resume_06-09-26 (1).pdf",
+          "relationship_score": 0.4545,
+          "recommended_placement": "navigation or hero brand anchor",
+          "recommended_crop": "contain the full mark without clipping",
+          "caption": "The image is a certificate of participation issued by the Humanoid Robot Club. The certificate is rectangular in shape with a black border and a white background. On the left side of the certificate, there is a logo of the company \"Stark Hacks\" and on the right side, it reads \"Presented to Danish Nadar\". Below the logo, it says \"In recognition of your amazing creativity and builds at StarkHacks, the world's largest hardware hackathon. Thank you for helping build the future of hardware with 750+ of the top builders in the world.\" The certificate also has a signature at the bottom right corner that reads \"President, Humanoid Robotics Club\"",
+          "subtitle": "MAIN SOURCE: Danish-Nadar_AI-Engineer-Resume_06-09-26 (1).pdf",
+          "priority": 82
+        },
+        {
+          "field": "gallery",
+          "original_name": "officepro-internship.jpg",
+          "semantic_type": "logo_or_brand_asset",
+          "importance_score": 80,
+          "visual_quality": {
+            "width": 1200,
+            "height": 1200,
+            "megapixels": 1.44,
+            "resolution_score": 67,
+            "sharpness_score": 32,
+            "exposure_score": 86,
+            "overall_score": 59
+          },
+          "subject": "The image is a promotional graphic for Danish Nadar, an AI Software Development Intern at OfficePro. The background of the image is blue with a photo of Nadar",
+          "scene": "The image is a promotional graphic for Danish Nadar, an AI Software Development Intern at OfficePro. The background of the image is blue with a photo of Nadar in the center. He is wearing a black suit and glasses and is smiling at the camera. The text on the image reads \"Welcome to the team!\" and there is an orange circle on the top left corner with the OfficePro logo on the bottom right corner. On the bottom left corner, there is a white arrow pointing towards Nadar.",
+          "relationship_to_text": "MAIN SOURCE: Danish-Nadar_AI-Engineer-Resume_06-09-26 (1).pdf",
+          "relationship_score": 0.507,
+          "recommended_placement": "navigation or hero brand anchor",
+          "recommended_crop": "contain the full mark without clipping",
+          "caption": "The image is a promotional graphic for Danish Nadar, an AI Software Development Intern at OfficePro. The background of the image is blue with a photo of Nadar in the center. He is wearing a black suit and glasses and is smiling at the camera. The text on the image reads \"Welcome to the team!\" and there is an orange circle on the top left corner with the OfficePro logo on the bottom right corner. On the bottom left corner, there is a white arrow pointing towards Nadar",
+          "subtitle": "MAIN SOURCE: Danish-Nadar_AI-Engineer-Resume_06-09-26 (1).pdf",
+          "priority": 80
+        },
+        {
+          "field": "logo",
+          "original_name": "dn-logo.png",
+          "semantic_type": "logo_or_brand_asset",
+          "importance_score": 76,
+          "visual_quality": {
+            "width": 1024,
+            "height": 1024,
+            "megapixels": 1.05,
+            "resolution_score": 57,
+            "sharpness_score": 73,
+            "exposure_score": 22,
+            "overall_score": 56
+          },
+          "subject": "The image is a logo or emblem with a dark background. It consists of three overlapping triangles, each with a different color - red, blue, and white. The red triangle is on the left side, the blue triangle is",
+          "scene": "The image is a logo or emblem with a dark background. It consists of three overlapping triangles, each with a different color - red, blue, and white. The red triangle is on the left side, the blue triangle is in the middle, and the white triangle is at the bottom. The triangles are arranged in a way that they form a triangular shape, with the red triangle on top and the blue triangles on the bottom, creating a sense of depth and dimension. The overall design is modern and futuristic, with sharp lines and sharp edges.",
+          "relationship_to_text": "Designed, researched, and deployed an AI-powered “Leadership Avatar” platform, enabling scholars and participants to strengthen leadership and interpersonal skills through simulated, interactive role-play experiences.",
+          "relationship_score": 0.2208,
+          "recommended_placement": "navigation or hero brand anchor",
+          "recommended_crop": "contain the full mark without clipping",
+          "caption": "The image is a logo or emblem with a dark background. It consists of three overlapping triangles, each with a different color - red, blue, and white. The red triangle is on the left side, the blue triangle is in the middle, and the white triangle is at the bottom. The triangles are arranged in a way that they form a triangular shape, with the red triangle on top and the blue triangles on the bottom, creating a sense of depth and dimension. The overall design is modern and futuristic, with sharp lines and sharp edges",
+          "subtitle": "Designed, researched, and deployed an AI-powered “Leadership Avatar” platform, enabling scholars and participants to strengthen leadership and interpersonal skills through simulated, interactive role-play experiences.",
+          "priority": 76
+        },
+        {
+          "field": "gallery",
+          "original_name": "intelligent-systems-safer-roads.jpg",
+          "semantic_type": "project_screenshot",
+          "importance_score": 73,
+          "visual_quality": {
+            "width": 1672,
+            "height": 941,
+            "megapixels": 1.57,
+            "resolution_score": 70,
+            "sharpness_score": 74,
+            "exposure_score": 21,
+            "overall_score": 62
+          },
+          "subject": "The image shows a young man",
+          "scene": "The image shows a young man in a suit and glasses standing in front of a futuristic cityscape at night. He is smiling and has his arms crossed. The man is wearing a red tie and a black suit jacket. The cityscape behind him is filled with tall buildings and skyscrapers, and there are several cars and trucks on the road. The sky is dark and the city is lit up with blue and red lights. On the right side of the image, there is a futuristic interface with a steering wheel and dashboard. The image appears to be a representation of a car driving on a highway.",
+          "relationship_to_text": "Working with CAN-based vehicle signals to understand how perception and vehicle-state data interact",
+          "relationship_score": 0.3398,
+          "recommended_placement": "matching project case study",
+          "recommended_crop": "landscape crop centered on the primary interface",
+          "caption": "The image shows a young man in a suit and glasses standing in front of a futuristic cityscape at night. He is smiling and has his arms crossed. The man is wearing a red tie and a black suit jacket. The cityscape behind him is filled with tall buildings and skyscrapers, and there are several cars and trucks on the road. The sky is dark and the city is lit up with blue and red lights. On the right side of the image, there is a futuristic interface with a steering wheel and dashboard. The image appears to be a representation of a car driving on a highway",
+          "subtitle": "Working with CAN-based vehicle signals to understand how perception and vehicle-state data interact",
+          "priority": 73
+        },
+        {
+          "field": "gallery",
+          "original_name": "ecocar-autonomy.jpg",
+          "semantic_type": "leadership_or_event_media",
+          "importance_score": 70,
+          "visual_quality": {
+            "width": 1080,
+            "height": 1080,
+            "megapixels": 1.17,
+            "resolution_score": 60,
+            "sharpness_score": 51,
+            "exposure_score": 64,
+            "overall_score": 58
+          },
+          "subject": "The image is a promotional poster for a team member named Danish Nadar, an artificial intelligence 2nd year undergraduate student at the University of Illinois Tech Ecocar. The poster has a black background with a photo of Nadar",
+          "scene": "The image is a promotional poster for a team member named Danish Nadar, an artificial intelligence 2nd year undergraduate student at the University of Illinois Tech Ecocar. The poster has a black background with a photo of Nadar in the center. He is wearing a blue suit and glasses and is smiling at the camera. Behind Nadar is a black car parked on the side of a road with trees in the background. The text on the poster reads \"Team Member Tuesday\" and \"Artificial Intelligence 2nd Year Undergraduate Student CAV\".",
+          "relationship_to_text": "MAIN SOURCE: Danish-Nadar_AI-Engineer-Resume_06-09-26 (1).pdf",
+          "relationship_score": 0.4912,
+          "recommended_placement": "leadership, speaking, or experience story",
+          "recommended_crop": "preserve the subject and environmental context",
+          "caption": "The image is a promotional poster for a team member named Danish Nadar, an artificial intelligence 2nd year undergraduate student at the University of Illinois Tech Ecocar. The poster has a black background with a photo of Nadar in the center. He is wearing a blue suit and glasses and is smiling at the camera. Behind Nadar is a black car parked on the side of a road with trees in the background. The text on the poster reads \"Team Member Tuesday\" and \"Artificial Intelligence 2nd Year Undergraduate Student CAV\"",
+          "subtitle": "MAIN SOURCE: Danish-Nadar_AI-Engineer-Resume_06-09-26 (1).pdf",
+          "priority": 70
+        }
+      ],
+      "warnings": []
+    },
+    "privacy": {
+      "exclusions": [
+        "phone",
+        "location"
+      ],
+      "notes": ""
+    },
+    "assets": {
+      "headshot": [
+        {
+          "field": "headshot",
+          "src": "assets/headshot.png",
+          "originalName": "DN-Professional-Photo-Icon.png",
+          "mimetype": "image/png",
+          "vision_analyzed": true,
+          "importance_score": 85,
+          "visual_quality": {
+            "width": 500,
+            "height": 500,
+            "megapixels": 0.25,
+            "resolution_score": 38,
+            "sharpness_score": 49,
+            "exposure_score": 77,
+            "overall_score": 50
+          },
+          "subject": "The image is a portrait of a young man",
+          "scene": "The image is a portrait of a young man in a formal attire. He is wearing a black blazer, a maroon shirt, and a red and white checkered tie. He has dark hair and is wearing glasses. The man is smiling and looking directly at the camera. The…",
+          "relationship_to_text": "Designed, researched, and deployed an AI-powered “Leadership Avatar” platform, enabling scholars and participants to strengthen leadership and interpersonal skills through simulated, interactive role-play experiences.",
+          "recommended_placement": "hero",
+          "recommended_crop": "portrait crop; preserve the full face, shoulders, and natural headroom",
+          "caption": "The image is a portrait of a young man in a formal attire. He is wearing a black blazer, a maroon shirt, and a red and white checkered tie. He has dark hair and is wearing glasses. The man is smiling and looking…",
+          "subtitle": "Designed, researched, and deployed an AI-powered “Leadership Avatar” platform, enabling scholars and participants to strengthen leadership and interpersonal skills through simulated, interactive role-play experiences.",
+          "priority": 85
+        }
+      ],
+      "logo": [
+        {
+          "field": "logo",
+          "src": "assets/logo.png",
+          "originalName": "dn-logo.png",
+          "mimetype": "image/png",
+          "vision_analyzed": true,
+          "importance_score": 76,
+          "visual_quality": {
+            "width": 1024,
+            "height": 1024,
+            "megapixels": 1.05,
+            "resolution_score": 57,
+            "sharpness_score": 73,
+            "exposure_score": 22,
+            "overall_score": 56
+          },
+          "subject": "The image is a logo or emblem with a dark background. It consists of three overlapping triangles, each with a different color - red, blue, and white. The red triangle is on the…",
+          "scene": "The image is a logo or emblem with a dark background. It consists of three overlapping triangles, each with a different color - red, blue, and white. The red triangle is on the left side, the blue triangle is in the middle, and the white…",
+          "relationship_to_text": "Designed, researched, and deployed an AI-powered “Leadership Avatar” platform, enabling scholars and participants to strengthen leadership and interpersonal skills through simulated, interactive role-play experiences.",
+          "recommended_placement": "navigation or hero brand anchor",
+          "recommended_crop": "contain the full mark without clipping",
+          "caption": "The image is a logo or emblem with a dark background. It consists of three overlapping triangles, each with a different color - red, blue, and white. The red triangle is on the left side, the blue triangle is in the…",
+          "subtitle": "Designed, researched, and deployed an AI-powered “Leadership Avatar” platform, enabling scholars and participants to strengthen leadership and interpersonal skills through simulated, interactive role-play experiences.",
+          "priority": 76
+        }
+      ],
+      "gallery": [
+        {
+          "field": "gallery",
+          "src": "assets/gallery-1.jpg",
+          "originalName": "ecocar-autonomy.jpg",
+          "mimetype": "image/jpeg",
+          "vision_analyzed": true,
+          "importance_score": 70,
+          "visual_quality": {
+            "width": 1080,
+            "height": 1080,
+            "megapixels": 1.17,
+            "resolution_score": 60,
+            "sharpness_score": 51,
+            "exposure_score": 64,
+            "overall_score": 58
+          },
+          "subject": "The image is a promotional poster for a team member named Danish Nadar, an artificial intelligence 2nd year undergraduate student at the University of Illinois Tech Ecocar. The…",
+          "scene": "The image is a promotional poster for a team member named Danish Nadar, an artificial intelligence 2nd year undergraduate student at the University of Illinois Tech Ecocar. The poster has a black background with a photo of Nadar in the…",
+          "relationship_to_text": "MAIN SOURCE: Danish-Nadar_AI-Engineer-Resume_06-09-26 (1).pdf",
+          "recommended_placement": "leadership, speaking, or experience story",
+          "recommended_crop": "preserve the subject and environmental context",
+          "caption": "The image is a promotional poster for a team member named Danish Nadar, an artificial intelligence 2nd year undergraduate student at the University of Illinois Tech Ecocar. The poster has a black background with a photo…",
+          "subtitle": "MAIN SOURCE: Danish-Nadar_AI-Engineer-Resume_06-09-26 (1).pdf",
+          "priority": 70
+        },
+        {
+          "field": "gallery",
+          "src": "assets/gallery-2.jpg",
+          "originalName": "intelligent-systems-safer-roads.jpg",
+          "mimetype": "image/jpeg",
+          "vision_analyzed": true,
+          "importance_score": 73,
+          "visual_quality": {
+            "width": 1672,
+            "height": 941,
+            "megapixels": 1.57,
+            "resolution_score": 70,
+            "sharpness_score": 74,
+            "exposure_score": 21,
+            "overall_score": 62
+          },
+          "subject": "The image shows a young man",
+          "scene": "The image shows a young man in a suit and glasses standing in front of a futuristic cityscape at night. He is smiling and has his arms crossed. The man is wearing a red tie and a black suit jacket. The cityscape behind him is filled with…",
+          "relationship_to_text": "Working with CAN-based vehicle signals to understand how perception and vehicle-state data interact",
+          "recommended_placement": "matching project case study",
+          "recommended_crop": "landscape crop centered on the primary interface",
+          "caption": "The image shows a young man in a suit and glasses standing in front of a futuristic cityscape at night. He is smiling and has his arms crossed. The man is wearing a red tie and a black suit jacket. The cityscape behind…",
+          "subtitle": "Working with CAN-based vehicle signals to understand how perception and vehicle-state data interact",
+          "priority": 73
+        },
+        {
+          "field": "gallery",
+          "src": "assets/gallery-3.jpg",
+          "originalName": "itr-leadership.jpg",
+          "mimetype": "image/jpeg",
+          "vision_analyzed": true,
+          "importance_score": 93,
+          "visual_quality": {
+            "width": 960,
+            "height": 960,
+            "megapixels": 0.92,
+            "resolution_score": 54,
+            "sharpness_score": 100,
+            "exposure_score": 77,
+            "overall_score": 75
+          },
+          "subject": "The image is an infographic titled \"Treasurer Danish Nadar - Artificial Intelligence\". It features a photo of a young man",
+          "scene": "The image is an infographic titled \"Treasurer Danish Nadar - Artificial Intelligence\". It features a photo of a young man in a suit and tie, with a smile on his face. He is standing in front of a computer screen with a red and black logo…",
+          "relationship_to_text": "MAIN SOURCE: Danish-Nadar_AI-Engineer-Resume_06-09-26 (1).pdf",
+          "recommended_placement": "hero",
+          "recommended_crop": "portrait crop; preserve the full face, shoulders, and natural headroom",
+          "caption": "The image is an infographic titled \"Treasurer Danish Nadar - Artificial Intelligence\". It features a photo of a young man in a suit and tie, with a smile on his face. He is standing in front of a computer screen with a…",
+          "subtitle": "MAIN SOURCE: Danish-Nadar_AI-Engineer-Resume_06-09-26 (1).pdf",
+          "priority": 93
+        },
+        {
+          "field": "gallery",
+          "src": "assets/gallery-4.jpg",
+          "originalName": "officepro-internship.jpg",
+          "mimetype": "image/jpeg",
+          "vision_analyzed": true,
+          "importance_score": 80,
+          "visual_quality": {
+            "width": 1200,
+            "height": 1200,
+            "megapixels": 1.44,
+            "resolution_score": 67,
+            "sharpness_score": 32,
+            "exposure_score": 86,
+            "overall_score": 59
+          },
+          "subject": "The image is a promotional graphic for Danish Nadar, an AI Software Development Intern at OfficePro. The background of the image is blue with a photo of Nadar",
+          "scene": "The image is a promotional graphic for Danish Nadar, an AI Software Development Intern at OfficePro. The background of the image is blue with a photo of Nadar in the center. He is wearing a black suit and glasses and is smiling at the…",
+          "relationship_to_text": "MAIN SOURCE: Danish-Nadar_AI-Engineer-Resume_06-09-26 (1).pdf",
+          "recommended_placement": "navigation or hero brand anchor",
+          "recommended_crop": "contain the full mark without clipping",
+          "caption": "The image is a promotional graphic for Danish Nadar, an AI Software Development Intern at OfficePro. The background of the image is blue with a photo of Nadar in the center. He is wearing a black suit and glasses and is…",
+          "subtitle": "MAIN SOURCE: Danish-Nadar_AI-Engineer-Resume_06-09-26 (1).pdf",
+          "priority": 80
+        },
+        {
+          "field": "gallery",
+          "src": "assets/gallery-5.jpg",
+          "originalName": "starkhacks-observ-e-win.jpg",
+          "mimetype": "image/jpeg",
+          "vision_analyzed": true,
+          "importance_score": 82,
+          "visual_quality": {
+            "width": 1920,
+            "height": 1273,
+            "megapixels": 2.44,
+            "resolution_score": 91,
+            "sharpness_score": 47,
+            "exposure_score": 68,
+            "overall_score": 71
+          },
+          "subject": "The image is a certificate of participation issued by the Humanoid Robot Club. The certificate is rectangular",
+          "scene": "The image is a certificate of participation issued by the Humanoid Robot Club. The certificate is rectangular in shape with a black border and a white background. On the left side of the certificate, there is a logo of the company \"Stark…",
+          "relationship_to_text": "MAIN SOURCE: Danish-Nadar_AI-Engineer-Resume_06-09-26 (1).pdf",
+          "recommended_placement": "navigation or hero brand anchor",
+          "recommended_crop": "contain the full mark without clipping",
+          "caption": "The image is a certificate of participation issued by the Humanoid Robot Club. The certificate is rectangular in shape with a black border and a white background. On the left side of the certificate, there is a logo of…",
+          "subtitle": "MAIN SOURCE: Danish-Nadar_AI-Engineer-Resume_06-09-26 (1).pdf",
+          "priority": 82
+        }
+      ],
+      "resume": [
+        {
+          "field": "resume",
+          "src": "assets/resume.pdf",
+          "originalName": "Danish-Nadar_AI-Engineer-Resume_06-09-26 (1).pdf",
+          "mimetype": "application/pdf"
+        }
+      ]
+    }
+  },
+  "colors": {
+    "color1": "#C91313",
+    "color2": "#3477FE"
+  },
+  "privacy": {
+    "exclusions": [
+      "phone",
+      "location"
+    ],
+    "notes": ""
+  },
+  "assets": {
+    "headshot": [
+      {
+        "field": "headshot",
+        "src": "assets/headshot.png",
+        "originalName": "DN-Professional-Photo-Icon.png",
+        "mimetype": "image/png",
+        "vision_analyzed": true,
+        "importance_score": 85,
+        "visual_quality": {
+          "width": 500,
+          "height": 500,
+          "megapixels": 0.25,
+          "resolution_score": 38,
+          "sharpness_score": 49,
+          "exposure_score": 77,
+          "overall_score": 50
+        },
+        "subject": "The image is a portrait of a young man",
+        "scene": "The image is a portrait of a young man in a formal attire. He is wearing a black blazer, a maroon shirt, and a red and white checkered tie. He has dark hair and is wearing glasses. The man is smiling and looking directly at the camera. The…",
+        "relationship_to_text": "Designed, researched, and deployed an AI-powered “Leadership Avatar” platform, enabling scholars and participants to strengthen leadership and interpersonal skills through simulated, interactive role-play experiences.",
+        "recommended_placement": "hero",
+        "recommended_crop": "portrait crop; preserve the full face, shoulders, and natural headroom",
+        "caption": "The image is a portrait of a young man in a formal attire. He is wearing a black blazer, a maroon shirt, and a red and white checkered tie. He has dark hair and is wearing glasses. The man is smiling and looking…",
+        "subtitle": "Designed, researched, and deployed an AI-powered “Leadership Avatar” platform, enabling scholars and participants to strengthen leadership and interpersonal skills through simulated, interactive role-play experiences.",
+        "priority": 85
+      }
+    ],
+    "logo": [
+      {
+        "field": "logo",
+        "src": "assets/logo.png",
+        "originalName": "dn-logo.png",
+        "mimetype": "image/png",
+        "vision_analyzed": true,
+        "importance_score": 76,
+        "visual_quality": {
+          "width": 1024,
+          "height": 1024,
+          "megapixels": 1.05,
+          "resolution_score": 57,
+          "sharpness_score": 73,
+          "exposure_score": 22,
+          "overall_score": 56
+        },
+        "subject": "The image is a logo or emblem with a dark background. It consists of three overlapping triangles, each with a different color - red, blue, and white. The red triangle is on the…",
+        "scene": "The image is a logo or emblem with a dark background. It consists of three overlapping triangles, each with a different color - red, blue, and white. The red triangle is on the left side, the blue triangle is in the middle, and the white…",
+        "relationship_to_text": "Designed, researched, and deployed an AI-powered “Leadership Avatar” platform, enabling scholars and participants to strengthen leadership and interpersonal skills through simulated, interactive role-play experiences.",
+        "recommended_placement": "navigation or hero brand anchor",
+        "recommended_crop": "contain the full mark without clipping",
+        "caption": "The image is a logo or emblem with a dark background. It consists of three overlapping triangles, each with a different color - red, blue, and white. The red triangle is on the left side, the blue triangle is in the…",
+        "subtitle": "Designed, researched, and deployed an AI-powered “Leadership Avatar” platform, enabling scholars and participants to strengthen leadership and interpersonal skills through simulated, interactive role-play experiences.",
+        "priority": 76
+      }
+    ],
+    "gallery": [
+      {
+        "field": "gallery",
+        "src": "assets/gallery-1.jpg",
+        "originalName": "ecocar-autonomy.jpg",
+        "mimetype": "image/jpeg",
+        "vision_analyzed": true,
+        "importance_score": 70,
+        "visual_quality": {
+          "width": 1080,
+          "height": 1080,
+          "megapixels": 1.17,
+          "resolution_score": 60,
+          "sharpness_score": 51,
+          "exposure_score": 64,
+          "overall_score": 58
+        },
+        "subject": "The image is a promotional poster for a team member named Danish Nadar, an artificial intelligence 2nd year undergraduate student at the University of Illinois Tech Ecocar. The…",
+        "scene": "The image is a promotional poster for a team member named Danish Nadar, an artificial intelligence 2nd year undergraduate student at the University of Illinois Tech Ecocar. The poster has a black background with a photo of Nadar in the…",
+        "relationship_to_text": "MAIN SOURCE: Danish-Nadar_AI-Engineer-Resume_06-09-26 (1).pdf",
+        "recommended_placement": "leadership, speaking, or experience story",
+        "recommended_crop": "preserve the subject and environmental context",
+        "caption": "The image is a promotional poster for a team member named Danish Nadar, an artificial intelligence 2nd year undergraduate student at the University of Illinois Tech Ecocar. The poster has a black background with a photo…",
+        "subtitle": "MAIN SOURCE: Danish-Nadar_AI-Engineer-Resume_06-09-26 (1).pdf",
+        "priority": 70
+      },
+      {
+        "field": "gallery",
+        "src": "assets/gallery-2.jpg",
+        "originalName": "intelligent-systems-safer-roads.jpg",
+        "mimetype": "image/jpeg",
+        "vision_analyzed": true,
+        "importance_score": 73,
+        "visual_quality": {
+          "width": 1672,
+          "height": 941,
+          "megapixels": 1.57,
+          "resolution_score": 70,
+          "sharpness_score": 74,
+          "exposure_score": 21,
+          "overall_score": 62
+        },
+        "subject": "The image shows a young man",
+        "scene": "The image shows a young man in a suit and glasses standing in front of a futuristic cityscape at night. He is smiling and has his arms crossed. The man is wearing a red tie and a black suit jacket. The cityscape behind him is filled with…",
+        "relationship_to_text": "Working with CAN-based vehicle signals to understand how perception and vehicle-state data interact",
+        "recommended_placement": "matching project case study",
+        "recommended_crop": "landscape crop centered on the primary interface",
+        "caption": "The image shows a young man in a suit and glasses standing in front of a futuristic cityscape at night. He is smiling and has his arms crossed. The man is wearing a red tie and a black suit jacket. The cityscape behind…",
+        "subtitle": "Working with CAN-based vehicle signals to understand how perception and vehicle-state data interact",
+        "priority": 73
+      },
+      {
+        "field": "gallery",
+        "src": "assets/gallery-3.jpg",
+        "originalName": "itr-leadership.jpg",
+        "mimetype": "image/jpeg",
+        "vision_analyzed": true,
+        "importance_score": 93,
+        "visual_quality": {
+          "width": 960,
+          "height": 960,
+          "megapixels": 0.92,
+          "resolution_score": 54,
+          "sharpness_score": 100,
+          "exposure_score": 77,
+          "overall_score": 75
+        },
+        "subject": "The image is an infographic titled \"Treasurer Danish Nadar - Artificial Intelligence\". It features a photo of a young man",
+        "scene": "The image is an infographic titled \"Treasurer Danish Nadar - Artificial Intelligence\". It features a photo of a young man in a suit and tie, with a smile on his face. He is standing in front of a computer screen with a red and black logo…",
+        "relationship_to_text": "MAIN SOURCE: Danish-Nadar_AI-Engineer-Resume_06-09-26 (1).pdf",
+        "recommended_placement": "hero",
+        "recommended_crop": "portrait crop; preserve the full face, shoulders, and natural headroom",
+        "caption": "The image is an infographic titled \"Treasurer Danish Nadar - Artificial Intelligence\". It features a photo of a young man in a suit and tie, with a smile on his face. He is standing in front of a computer screen with a…",
+        "subtitle": "MAIN SOURCE: Danish-Nadar_AI-Engineer-Resume_06-09-26 (1).pdf",
+        "priority": 93
+      },
+      {
+        "field": "gallery",
+        "src": "assets/gallery-4.jpg",
+        "originalName": "officepro-internship.jpg",
+        "mimetype": "image/jpeg",
+        "vision_analyzed": true,
+        "importance_score": 80,
+        "visual_quality": {
+          "width": 1200,
+          "height": 1200,
+          "megapixels": 1.44,
+          "resolution_score": 67,
+          "sharpness_score": 32,
+          "exposure_score": 86,
+          "overall_score": 59
+        },
+        "subject": "The image is a promotional graphic for Danish Nadar, an AI Software Development Intern at OfficePro. The background of the image is blue with a photo of Nadar",
+        "scene": "The image is a promotional graphic for Danish Nadar, an AI Software Development Intern at OfficePro. The background of the image is blue with a photo of Nadar in the center. He is wearing a black suit and glasses and is smiling at the…",
+        "relationship_to_text": "MAIN SOURCE: Danish-Nadar_AI-Engineer-Resume_06-09-26 (1).pdf",
+        "recommended_placement": "navigation or hero brand anchor",
+        "recommended_crop": "contain the full mark without clipping",
+        "caption": "The image is a promotional graphic for Danish Nadar, an AI Software Development Intern at OfficePro. The background of the image is blue with a photo of Nadar in the center. He is wearing a black suit and glasses and is…",
+        "subtitle": "MAIN SOURCE: Danish-Nadar_AI-Engineer-Resume_06-09-26 (1).pdf",
+        "priority": 80
+      },
+      {
+        "field": "gallery",
+        "src": "assets/gallery-5.jpg",
+        "originalName": "starkhacks-observ-e-win.jpg",
+        "mimetype": "image/jpeg",
+        "vision_analyzed": true,
+        "importance_score": 82,
+        "visual_quality": {
+          "width": 1920,
+          "height": 1273,
+          "megapixels": 2.44,
+          "resolution_score": 91,
+          "sharpness_score": 47,
+          "exposure_score": 68,
+          "overall_score": 71
+        },
+        "subject": "The image is a certificate of participation issued by the Humanoid Robot Club. The certificate is rectangular",
+        "scene": "The image is a certificate of participation issued by the Humanoid Robot Club. The certificate is rectangular in shape with a black border and a white background. On the left side of the certificate, there is a logo of the company \"Stark…",
+        "relationship_to_text": "MAIN SOURCE: Danish-Nadar_AI-Engineer-Resume_06-09-26 (1).pdf",
+        "recommended_placement": "navigation or hero brand anchor",
+        "recommended_crop": "contain the full mark without clipping",
+        "caption": "The image is a certificate of participation issued by the Humanoid Robot Club. The certificate is rectangular in shape with a black border and a white background. On the left side of the certificate, there is a logo of…",
+        "subtitle": "MAIN SOURCE: Danish-Nadar_AI-Engineer-Resume_06-09-26 (1).pdf",
+        "priority": 82
+      }
+    ],
+    "resume": [
+      {
+        "field": "resume",
+        "src": "assets/resume.pdf",
+        "originalName": "Danish-Nadar_AI-Engineer-Resume_06-09-26 (1).pdf",
+        "mimetype": "application/pdf"
+      }
+    ]
+  },
+  "workflow": {
+    "purpose_key": "student",
+    "purpose_label": "Student / internship portfolio",
+    "visual_style": "technical",
+    "creative_preferences": {
+      "interaction_style": "rich",
+      "mouse_effects": "light",
+      "scroll_animations": "cinematic",
+      "card_style": "glass",
+      "section_density": "compact",
+      "animation_style": "creative",
+      "accent_style": "vibrant"
+    }
+  },
+  "visual_direction": "Use a technical portfolio feel: systems, projects, proof points, diagrams/visual blocks, precise language, and strong color accents.",
+  "color_strategy": "Use #C91313 and #3477FE as the main color direction.",
+  "pages_or_sections": [
+    {
+      "id": "hero",
+      "label": "Hero",
+      "purpose": "Create a clear first impression from the approved source material.",
+      "content_notes": [
+        "AI Engineer and Full-Stack Developer focused on designing, developing, and maintaining scalable web applications, backend services, and AI-powered software solutions.",
+        "Hands-on experience with React, JavaScript/TypeScript, Python, REST APIs, databases, cloud deployment, testing, debugging, and rapid product development across startup, education, robotics, and security environments."
+      ]
+    },
+    {
+      "id": "about",
+      "label": "About Danish",
+      "purpose": "Turn the strongest provided facts into a natural website narrative without adding unsupported details.",
+      "content_notes": [
+        "AI Engineer and Full-Stack Developer focused on designing, developing, and maintaining scalable web applications, backend services, and AI-powered software solutions.",
+        "Hands-on experience with React, JavaScript/TypeScript, Python, REST APIs, databases, cloud deployment, testing, debugging, and rapid product development across startup, education, robotics, and security environments.",
+        "Programming & Web: Python, JavaScript, TypeScript, React.js, HTML, CSS, Node.js, Java, SQL, REST APIs, JSON, Full-Stack Dev.",
+        "Databases & Cloud: PostgreSQL, MySQL, MongoDB, Supabase, Vercel, AWS Services, Azure AI Foundry, Docker, Database Design AI/ML: LLMs, prompt/context engineering, Groq, Ollama, Hugging Face, PyTorch, TensorFlow, Scikit-Learn, NLP, computer vision LLM & Development Tools: ChatGPT, Claude, GitHub Copilot, Cursor,…",
+        "Product & Collaboration: Cross-functional collaboration, technical communication, ambiguity and stakeholder management.",
+        "Frontend Frameworks: Next.js, Responsive Design, Component-Based Architecture, Client-Side Routing, API-Driven Interfaces"
+      ]
+    },
+    {
+      "id": "projects",
+      "label": "Projects",
+      "purpose": "Present every source-supported project as useful visitor-facing cards.",
+      "content_notes": [
+        "Built and deployed a full-stack AI web application MVP in one week through rapid prototyping, agile iteration, and feedback-driven development.",
+        "Scaled repetitive DNS security reviews into a data-processing/reporting workflow, accelerating analysis by roughly 40x.",
+        "Built a Python pipeline to automate SPF, DKIM, and DMARC validation across DNS records for security analysis."
+      ]
+    },
+    {
+      "id": "services",
+      "label": "Services",
+      "purpose": "Show source-supported offers, products, packages, or services clearly.",
+      "content_notes": [
+        "AI Engineer and Full-Stack Developer focused on designing, developing, and maintaining scalable web applications, backend services, and AI-powered software solutions.",
+        "Hands-on experience with React, JavaScript/TypeScript, Python, REST APIs, databases, cloud deployment, testing, debugging, and rapid product development across startup, education, robotics, and security environments.",
+        "Databases & Cloud: PostgreSQL, MySQL, MongoDB, Supabase, Vercel, AWS Services, Azure AI Foundry, Docker, Database Design AI/ML: LLMs, prompt/context engineering, Groq, Ollama, Hugging Face, PyTorch, TensorFlow, Scikit-Learn, NLP, computer vision LLM & Development Tools: ChatGPT, Claude, GitHub Copilot, Cursor,…",
+        "Product & Collaboration: Cross-functional collaboration, technical communication, ambiguity and stakeholder management.",
+        "Frontend Frameworks: Next.js, Responsive Design, Component-Based Architecture, Client-Side Routing, API-Driven Interfaces",
+        "Worked with the CTO to evaluate scalable AI architecture, AWS infrastructure, backend services, and data-flow feasibility.",
+        "Prototyped AI-powered instructional software using Azure AI Foundry, Python, and cloud-based AI services.",
+        "Automated deployment and maintenance workflows with Python and PowerShell to support a 50+ computer training fleet."
+      ]
+    },
+    {
+      "id": "proof",
+      "label": "Credibility",
+      "purpose": "Make concrete evidence easy to scan without treating contact details or standalone certificates as marketing proof.",
+      "content_notes": [
+        "Built and deployed a full-stack AI web application MVP in one week through rapid prototyping, agile iteration, and feedback-driven development.",
+        "Built a Python pipeline to automate SPF, DKIM, and DMARC validation across DNS records for security analysis.",
+        "Automated deployment and maintenance workflows with Python and PowerShell to support a 50+ computer training fleet.",
+        "Machine Learning Engineer – Grupo Eloria",
+        "Built and deployed a full-stack AI web application MVP in one week through rapid prototyping, agile iteration, and feedback-driven development.",
+        "Worked with the CTO to evaluate scalable AI architecture, AWS infrastructure, backend services, and data-flow feasibility.",
+        "Contributed to technical planning across AI features, cloud infrastructure, architecture, and deployment constraints.",
+        "Used LLM tools and AI-assisted workflows to accelerate experimentation, debugging, and prototype development.",
+        "Software Automation Engineer (Contractor Position) – Technology Transition Paradigm (TTP)",
+        "Built a Python pipeline to automate SPF, DKIM, and DMARC validation across DNS records for security analysis.",
+        "Scaled repetitive DNS security reviews into a data-processing/reporting workflow, accelerating analysis by roughly 40x."
+      ]
+    },
+    {
+      "id": "contact",
+      "label": "Connect",
+      "purpose": "Give the visitor a privacy-safe next step using only non-excluded contact details when available.",
+      "content_notes": [
+        "danish.t.nadar@gmail.com"
+      ]
+    }
+  ],
+  "calls_to_action": [],
+  "seo": {
+    "title": "Danish Nadar",
+    "description": "AI Engineer and Full-Stack Developer focused on designing, developing, and maintaining scalable web applications, backend services, and AI-powered software solutions."
+  },
+  "contact": {
+    "email": "danish.t.nadar@gmail.com",
+    "phone": "",
+    "location": "",
+    "linkedin": "https://www.linkedin.com/in/danish-nadar",
+    "github": "",
+    "portfolio": "",
+    "booking": "",
+    "publication": ""
+  }
+}
